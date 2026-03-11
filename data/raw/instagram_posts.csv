@@ -1,0 +1,1001 @@
+post_shortcode,timestamp,likes,comments,caption,caption_length,hashtag_count,emoji_count,is_video,media_count,image_width,image_height,brightness_mean,colour_r_mean,colour_g_mean,colour_b_mean,early_likes
+SYN00000,2025-01-01 00:52:54,51,2,Exciting news coming soon... Stay tuned! #teaser #announcement,215,5,1,0,1,1200,640,104.55,155.49,118.71,145.6,12
+SYN00001,2025-01-01 06:58:27,2283,48,Exciting news coming soon... Stay tuned! #teaser #announcement,26,5,1,0,2,750,1350,131.53,163.34,139.6,113.76,549
+SYN00002,2025-01-01 12:14:20,1168,32,Happy birthday to my best friend 🎂❤️ #friends #celebration,283,6,3,0,1,1200,1350,141.12,90.89,114.9,77.26,172
+SYN00003,2025-01-01 18:21:34,342,31,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,182,2,2,0,1,1200,640,163.2,108.01,76.87,115.5,54
+SYN00004,2025-01-02 00:18:50,513,35,Weekend vibes 🌊☀️ #beach #relax #summer,125,6,1,1,1,750,1350,130.24,191.62,149.74,205.91,89
+SYN00005,2025-01-02 06:18:15,30,1,New product launch 🎉🚀 Check link in bio! #marketing #launch,190,4,1,0,1,1200,640,114.69,189.24,130.78,176.95,7
+SYN00006,2025-01-02 12:51:32,225,19,New product launch 🎉🚀 Check link in bio! #marketing #launch,100,2,6,0,2,1200,750,112.7,116.94,108.65,103.24,103
+SYN00007,2025-01-02 18:27:18,2001,175,Monday motivation 💪 Keep pushing! #gym #fitness #goals,91,9,1,0,2,1200,1350,140.69,144.12,130.18,43.31,495
+SYN00008,2025-01-03 00:36:09,1310,113,Monday motivation 💪 Keep pushing! #gym #fitness #goals,123,5,2,0,1,1200,1080,109.47,147.62,143.61,209.36,511
+SYN00009,2025-01-03 06:07:46,600,56,Monday motivation 💪 Keep pushing! #gym #fitness #goals,266,3,1,0,1,750,1350,96.87,190.31,138.11,77.2,80
+SYN00010,2025-01-03 12:20:38,396,13,Loving this beautiful sunset! #nature #photography #mood,67,2,1,0,3,640,640,114.68,133.81,55.1,133.85,133
+SYN00011,2025-01-03 18:05:30,1049,82,Monday motivation 💪 Keep pushing! #gym #fitness #goals,163,6,2,0,1,1200,640,90.27,71.51,62.84,39.86,307
+SYN00012,2025-01-04 00:24:42,288,15,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,125,3,2,0,1,750,1080,185.52,100.96,140.65,95.46,141
+SYN00013,2025-01-04 06:35:35,55,5,Weekend vibes 🌊☀️ #beach #relax #summer,275,6,1,0,2,750,1080,147.9,245.34,90.64,39.67,24
+SYN00014,2025-01-04 12:57:24,400,30,Throwback to an amazing trip ✈️ #travel #wanderlust,212,5,2,0,1,750,640,178.63,69.66,78.3,57.72,113
+SYN00015,2025-01-04 18:52:51,654,52,Throwback to an amazing trip ✈️ #travel #wanderlust,50,2,1,1,3,750,750,144.56,122.01,128.02,68.39,268
+SYN00016,2025-01-05 00:48:39,1552,107,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,114,7,3,0,2,1080,750,175.74,212.54,77.24,131.47,275
+SYN00017,2025-01-05 06:02:10,72,2,Behind the scenes of our latest shoot 📸 #bts #creative,202,6,3,1,1,640,640,141.02,88.01,98.23,105.68,23
+SYN00018,2025-01-05 12:28:05,348,21,Exciting news coming soon... Stay tuned! #teaser #announcement,287,5,3,0,1,640,750,151.79,10.92,144.83,232.05,45
+SYN00019,2025-01-05 18:56:20,369,36,Throwback to an amazing trip ✈️ #travel #wanderlust,246,8,3,0,1,1200,1080,65.99,18.28,62.01,161.02,88
+SYN00020,2025-01-06 00:12:49,108,10,Loving this beautiful sunset! #nature #photography #mood,230,3,4,0,1,750,750,102.57,88.23,67.11,162.0,21
+SYN00021,2025-01-06 06:39:51,724,10,Behind the scenes of our latest shoot 📸 #bts #creative,77,5,3,1,3,1080,1080,131.11,49.48,58.62,132.67,281
+SYN00022,2025-01-06 12:25:15,989,25,Just finished reading this incredible book 📚 #reading #knowledge,206,5,0,0,2,750,1350,131.84,161.49,84.86,122.42,293
+SYN00023,2025-01-06 18:58:05,285,6,Loving this beautiful sunset! #nature #photography #mood,265,4,0,0,1,1200,1080,127.71,130.73,117.9,163.51,114
+SYN00024,2025-01-07 00:47:33,4751,358,New product launch 🎉🚀 Check link in bio! #marketing #launch,148,3,2,0,1,640,1350,143.59,34.65,93.34,2.85,1454
+SYN00025,2025-01-07 06:40:33,275,23,Throwback to an amazing trip ✈️ #travel #wanderlust,158,3,3,0,1,1200,1080,144.83,56.19,167.62,82.0,37
+SYN00026,2025-01-07 12:20:15,236,7,Exciting news coming soon... Stay tuned! #teaser #announcement,108,5,1,1,1,1200,1080,155.95,169.61,130.94,48.78,93
+SYN00027,2025-01-07 18:15:55,228,13,Monday motivation 💪 Keep pushing! #gym #fitness #goals,85,5,2,0,2,1200,750,150.07,127.73,114.34,25.21,99
+SYN00028,2025-01-08 00:38:44,152,13,Monday motivation 💪 Keep pushing! #gym #fitness #goals,291,6,2,0,2,1200,1080,166.12,177.35,159.36,75.41,70
+SYN00029,2025-01-08 06:19:44,206,16,Weekend vibes 🌊☀️ #beach #relax #summer,118,6,3,1,1,1200,640,166.37,164.76,68.42,58.35,68
+SYN00030,2025-01-08 12:07:39,72,4,Exciting news coming soon... Stay tuned! #teaser #announcement,197,6,0,0,1,1200,1350,135.24,73.98,145.33,163.74,29
+SYN00031,2025-01-08 18:56:25,321,20,New product launch 🎉🚀 Check link in bio! #marketing #launch,208,6,1,0,2,1200,1350,192.45,155.28,106.73,114.12,129
+SYN00032,2025-01-09 00:00:21,432,24,Happy birthday to my best friend 🎂❤️ #friends #celebration,163,7,1,1,1,640,1080,170.78,142.51,99.06,19.55,70
+SYN00033,2025-01-09 06:38:20,26,1,Throwback to an amazing trip ✈️ #travel #wanderlust,49,2,1,0,2,640,640,105.79,41.53,136.39,124.13,4
+SYN00034,2025-01-09 12:12:27,357,22,Weekend vibes 🌊☀️ #beach #relax #summer,142,5,0,0,1,750,1080,141.78,65.52,100.56,64.45,46
+SYN00035,2025-01-09 18:48:24,424,31,Exciting news coming soon... Stay tuned! #teaser #announcement,141,3,2,0,2,750,1080,74.72,217.51,121.37,112.8,97
+SYN00036,2025-01-10 00:07:54,748,66,Just finished reading this incredible book 📚 #reading #knowledge,288,1,0,0,3,1080,750,79.77,82.89,111.5,127.72,216
+SYN00037,2025-01-10 06:18:02,1712,115,Loving this beautiful sunset! #nature #photography #mood,93,8,0,0,3,1080,1080,115.02,136.46,125.73,76.23,855
+SYN00038,2025-01-10 12:42:38,1121,88,New product launch 🎉🚀 Check link in bio! #marketing #launch,251,0,2,0,3,640,1080,103.74,112.37,97.25,119.78,305
+SYN00039,2025-01-10 18:34:07,192,5,Exciting news coming soon... Stay tuned! #teaser #announcement,125,4,4,1,3,640,750,115.2,127.35,147.44,128.09,75
+SYN00040,2025-01-11 00:59:07,167,9,Throwback to an amazing trip ✈️ #travel #wanderlust,118,3,1,1,2,1080,750,139.85,115.02,43.45,102.61,63
+SYN00041,2025-01-11 06:45:47,809,9,Loving this beautiful sunset! #nature #photography #mood,230,3,3,1,3,640,640,166.76,158.61,137.43,77.62,147
+SYN00042,2025-01-11 12:16:15,209,7,Exciting news coming soon... Stay tuned! #teaser #announcement,50,2,1,0,3,1080,750,165.15,157.56,48.81,110.14,26
+SYN00043,2025-01-11 18:30:06,92,7,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,156,3,2,1,2,750,1350,142.4,124.72,88.63,103.72,29
+SYN00044,2025-01-12 00:03:09,6967,692,Weekend vibes 🌊☀️ #beach #relax #summer,121,8,2,0,1,640,1350,97.39,83.82,133.28,124.24,2648
+SYN00045,2025-01-12 06:50:05,278,5,Exciting news coming soon... Stay tuned! #teaser #announcement,112,6,0,0,1,640,640,113.28,97.25,44.52,98.13,139
+SYN00046,2025-01-12 12:45:34,190,9,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,55,4,3,0,2,1080,1080,149.12,56.96,120.83,56.36,46
+SYN00047,2025-01-12 18:50:05,29,2,Loving this beautiful sunset! #nature #photography #mood,280,6,2,0,1,1200,640,105.22,106.62,67.0,102.39,13
+SYN00048,2025-01-13 00:09:22,1121,32,Loving this beautiful sunset! #nature #photography #mood,204,5,7,0,2,1200,750,91.99,49.34,81.08,124.7,283
+SYN00049,2025-01-13 06:31:39,123,7,Loving this beautiful sunset! #nature #photography #mood,289,1,1,1,1,750,1080,144.77,128.75,79.47,118.33,46
+SYN00050,2025-01-13 12:21:07,418,32,Happy birthday to my best friend 🎂❤️ #friends #celebration,292,3,2,0,1,640,640,128.55,131.84,67.98,105.01,142
+SYN00051,2025-01-13 18:47:59,1290,84,Exciting news coming soon... Stay tuned! #teaser #announcement,49,3,1,0,2,640,640,123.67,160.21,54.46,88.1,156
+SYN00052,2025-01-14 00:25:28,126,3,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,198,3,1,0,3,1080,1350,163.29,71.2,187.49,85.77,17
+SYN00053,2025-01-14 06:53:22,444,19,Monday motivation 💪 Keep pushing! #gym #fitness #goals,173,9,1,1,1,1200,640,162.66,73.91,108.61,90.45,48
+SYN00054,2025-01-14 12:59:16,2511,202,Just finished reading this incredible book 📚 #reading #knowledge,33,2,6,0,3,1200,1080,183.43,180.99,71.69,158.43,624
+SYN00055,2025-01-14 18:10:46,21,1,Just finished reading this incredible book 📚 #reading #knowledge,33,3,0,0,2,750,640,110.46,65.25,95.33,67.35,8
+SYN00056,2025-01-15 00:34:28,153,2,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,13,5,1,0,1,1200,640,142.89,202.05,116.28,114.09,26
+SYN00057,2025-01-15 06:48:08,136,11,Monday motivation 💪 Keep pushing! #gym #fitness #goals,299,4,0,0,1,1200,750,130.57,83.04,101.75,53.39,47
+SYN00058,2025-01-15 12:36:54,322,4,New product launch 🎉🚀 Check link in bio! #marketing #launch,190,3,6,1,1,1200,640,140.15,83.32,70.66,144.41,69
+SYN00059,2025-01-15 18:21:37,381,29,Happy birthday to my best friend 🎂❤️ #friends #celebration,257,3,1,0,1,1080,1080,95.97,153.71,83.53,85.87,160
+SYN00060,2025-01-16 00:40:35,113,3,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,125,0,2,0,1,1200,1350,87.93,141.98,156.5,72.85,47
+SYN00061,2025-01-16 06:10:00,184,18,Throwback to an amazing trip ✈️ #travel #wanderlust,288,2,4,0,1,750,1350,128.79,185.66,65.91,119.7,75
+SYN00062,2025-01-16 12:39:23,160,7,Weekend vibes 🌊☀️ #beach #relax #summer,78,7,0,1,1,1200,1350,104.72,44.35,45.11,0.0,50
+SYN00063,2025-01-16 18:34:21,265,10,Weekend vibes 🌊☀️ #beach #relax #summer,263,4,2,0,2,750,1350,158.15,141.35,101.42,51.52,57
+SYN00064,2025-01-17 00:04:01,524,12,Behind the scenes of our latest shoot 📸 #bts #creative,190,3,2,0,1,1080,750,84.98,118.16,47.39,126.24,222
+SYN00065,2025-01-17 06:34:01,1203,45,Just finished reading this incredible book 📚 #reading #knowledge,178,11,1,0,2,1080,1080,87.45,76.93,83.16,155.66,210
+SYN00066,2025-01-17 12:47:04,1431,127,Loving this beautiful sunset! #nature #photography #mood,258,2,4,0,1,750,750,117.5,195.26,71.18,130.29,309
+SYN00067,2025-01-17 18:56:57,884,88,Throwback to an amazing trip ✈️ #travel #wanderlust,197,6,2,1,2,1080,1350,83.86,129.41,71.49,116.27,153
+SYN00068,2025-01-18 00:43:32,141,6,New product launch 🎉🚀 Check link in bio! #marketing #launch,63,11,2,1,3,640,750,180.28,117.49,117.43,218.47,52
+SYN00069,2025-01-18 06:49:05,402,20,Monday motivation 💪 Keep pushing! #gym #fitness #goals,147,3,1,1,1,640,640,124.51,138.16,124.0,132.11,151
+SYN00070,2025-01-18 12:22:43,6969,523,New product launch 🎉🚀 Check link in bio! #marketing #launch,177,5,1,1,3,640,1080,111.92,50.87,86.79,63.0,2516
+SYN00071,2025-01-18 18:35:39,1363,122,Just finished reading this incredible book 📚 #reading #knowledge,112,6,6,1,2,640,640,144.04,70.06,111.7,156.11,363
+SYN00072,2025-01-19 00:23:10,238,15,Loving this beautiful sunset! #nature #photography #mood,94,4,3,0,2,640,750,156.52,106.7,85.05,81.15,33
+SYN00073,2025-01-19 06:50:03,2693,122,Monday motivation 💪 Keep pushing! #gym #fitness #goals,221,3,2,1,2,1080,640,136.21,132.66,129.03,78.13,1251
+SYN00074,2025-01-19 12:24:38,253,12,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,12,10,4,0,1,750,750,127.96,170.99,63.28,47.86,77
+SYN00075,2025-01-19 18:58:19,181,13,Behind the scenes of our latest shoot 📸 #bts #creative,188,2,0,0,1,1080,750,100.5,84.6,120.78,91.49,48
+SYN00076,2025-01-20 00:42:36,2154,22,Monday motivation 💪 Keep pushing! #gym #fitness #goals,47,4,0,0,1,1200,1080,148.93,75.47,123.44,54.67,723
+SYN00077,2025-01-20 06:12:55,84,6,Just finished reading this incredible book 📚 #reading #knowledge,248,7,2,1,1,640,1080,172.5,140.06,196.76,135.08,15
+SYN00078,2025-01-20 12:00:34,41,2,New product launch 🎉🚀 Check link in bio! #marketing #launch,178,6,2,0,1,640,1080,123.41,114.56,53.59,104.36,6
+SYN00079,2025-01-20 18:37:33,1248,102,Weekend vibes 🌊☀️ #beach #relax #summer,39,7,3,1,3,1080,1350,104.54,43.15,207.95,48.76,327
+SYN00080,2025-01-21 00:52:32,417,8,New product launch 🎉🚀 Check link in bio! #marketing #launch,199,5,2,0,1,1200,1080,135.44,83.26,141.48,106.35,80
+SYN00081,2025-01-21 06:32:35,470,30,New product launch 🎉🚀 Check link in bio! #marketing #launch,34,7,4,0,3,1080,640,130.08,112.73,178.96,154.72,93
+SYN00082,2025-01-21 12:26:25,261,14,New product launch 🎉🚀 Check link in bio! #marketing #launch,121,1,6,0,1,750,1080,93.51,113.83,146.68,183.0,119
+SYN00083,2025-01-21 18:57:39,303,21,Behind the scenes of our latest shoot 📸 #bts #creative,215,6,0,0,1,640,1080,114.92,123.59,81.98,29.47,95
+SYN00084,2025-01-22 00:51:13,233,4,Just finished reading this incredible book 📚 #reading #knowledge,194,5,2,0,1,1080,1080,183.65,67.99,138.02,74.97,68
+SYN00085,2025-01-22 06:17:01,190,12,Throwback to an amazing trip ✈️ #travel #wanderlust,56,15,0,0,1,750,750,89.57,114.76,91.7,51.98,71
+SYN00086,2025-01-22 12:57:41,255,15,Behind the scenes of our latest shoot 📸 #bts #creative,237,6,1,1,3,640,750,109.28,157.88,111.91,125.91,123
+SYN00087,2025-01-22 18:43:33,246,15,Behind the scenes of our latest shoot 📸 #bts #creative,48,3,0,0,2,640,1080,101.54,4.49,73.89,46.6,36
+SYN00088,2025-01-23 00:18:49,149,10,Just finished reading this incredible book 📚 #reading #knowledge,25,2,1,0,1,640,750,104.19,108.7,91.25,157.67,65
+SYN00089,2025-01-23 06:25:00,210,15,Happy birthday to my best friend 🎂❤️ #friends #celebration,31,5,4,0,3,1200,750,116.64,53.52,146.39,164.17,70
+SYN00090,2025-01-23 12:11:42,20,2,Behind the scenes of our latest shoot 📸 #bts #creative,222,7,2,0,2,1080,1350,143.45,118.71,130.33,146.82,3
+SYN00091,2025-01-23 18:40:49,917,31,Monday motivation 💪 Keep pushing! #gym #fitness #goals,158,3,5,0,1,640,640,169.26,59.81,150.85,77.72,201
+SYN00092,2025-01-24 00:46:17,644,54,Happy birthday to my best friend 🎂❤️ #friends #celebration,250,3,2,0,2,640,750,136.1,125.36,66.08,80.56,189
+SYN00093,2025-01-24 06:26:19,364,20,Just finished reading this incredible book 📚 #reading #knowledge,281,4,3,0,2,750,640,109.47,185.07,49.53,89.45,137
+SYN00094,2025-01-24 12:02:41,536,9,Exciting news coming soon... Stay tuned! #teaser #announcement,68,2,1,0,1,1080,750,176.2,80.82,153.56,159.73,106
+SYN00095,2025-01-24 18:03:21,560,9,Exciting news coming soon... Stay tuned! #teaser #announcement,296,3,5,0,2,750,1080,67.94,86.62,150.97,33.59,176
+SYN00096,2025-01-25 00:33:01,169,7,Throwback to an amazing trip ✈️ #travel #wanderlust,211,5,2,1,1,1080,750,150.2,101.21,122.4,127.38,63
+SYN00097,2025-01-25 06:16:35,213,17,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,41,7,0,0,1,640,750,99.2,132.75,129.67,67.99,60
+SYN00098,2025-01-25 12:38:37,761,56,Behind the scenes of our latest shoot 📸 #bts #creative,171,5,4,0,1,1200,640,128.47,79.24,145.28,91.13,339
+SYN00099,2025-01-25 18:13:35,517,42,New product launch 🎉🚀 Check link in bio! #marketing #launch,264,7,1,0,3,750,1080,146.89,104.79,121.35,143.13,232
+SYN00100,2025-01-26 00:55:42,4684,265,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,263,2,2,0,2,1200,1350,81.84,93.22,133.78,41.8,1350
+SYN00101,2025-01-26 06:07:35,2817,140,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,18,6,5,0,1,1200,640,134.25,101.34,143.52,97.5,1378
+SYN00102,2025-01-26 12:58:53,1236,29,Happy birthday to my best friend 🎂❤️ #friends #celebration,148,4,2,0,1,1200,1080,136.55,133.22,111.73,104.2,161
+SYN00103,2025-01-26 18:21:15,162,6,Monday motivation 💪 Keep pushing! #gym #fitness #goals,19,2,2,0,1,1080,1080,173.87,142.04,102.9,108.32,16
+SYN00104,2025-01-27 00:16:56,205,10,Exciting news coming soon... Stay tuned! #teaser #announcement,223,6,5,0,2,1080,640,211.45,60.93,128.37,105.36,52
+SYN00105,2025-01-27 06:39:03,121,2,Weekend vibes 🌊☀️ #beach #relax #summer,282,3,0,1,1,1200,750,83.41,133.06,194.26,135.05,41
+SYN00106,2025-01-27 12:46:07,564,17,Monday motivation 💪 Keep pushing! #gym #fitness #goals,57,3,4,1,2,640,1080,172.51,245.83,85.33,89.66,198
+SYN00107,2025-01-27 18:05:37,15,1,Exciting news coming soon... Stay tuned! #teaser #announcement,120,4,3,1,3,640,1350,128.86,181.77,99.92,126.44,4
+SYN00108,2025-01-28 00:14:38,233,18,Weekend vibes 🌊☀️ #beach #relax #summer,162,4,5,0,2,1200,750,105.74,94.33,53.53,124.84,35
+SYN00109,2025-01-28 06:17:56,279,28,Behind the scenes of our latest shoot 📸 #bts #creative,132,5,0,0,1,750,640,141.07,125.28,130.22,122.87,47
+SYN00110,2025-01-28 12:13:11,65,6,Loving this beautiful sunset! #nature #photography #mood,111,4,2,0,1,750,640,90.93,118.66,96.45,133.75,29
+SYN00111,2025-01-28 18:37:44,1051,71,Just finished reading this incredible book 📚 #reading #knowledge,250,6,1,0,1,1080,640,92.72,138.38,65.99,122.69,470
+SYN00112,2025-01-29 00:12:43,103,5,Loving this beautiful sunset! #nature #photography #mood,200,4,5,0,2,750,640,77.95,103.11,112.77,105.96,38
+SYN00113,2025-01-29 06:37:15,556,37,Monday motivation 💪 Keep pushing! #gym #fitness #goals,226,7,3,0,2,640,1350,146.38,109.23,167.31,52.9,203
+SYN00114,2025-01-29 12:06:19,11390,919,Throwback to an amazing trip ✈️ #travel #wanderlust,60,9,1,0,1,1200,1350,139.81,90.77,102.68,171.07,3862
+SYN00115,2025-01-29 18:08:12,58,1,Monday motivation 💪 Keep pushing! #gym #fitness #goals,90,3,2,1,1,750,1080,105.57,163.82,105.88,186.26,11
+SYN00116,2025-01-30 00:51:52,338,16,Happy birthday to my best friend 🎂❤️ #friends #celebration,97,4,0,0,3,1200,1350,175.71,132.44,165.95,93.83,92
+SYN00117,2025-01-30 06:19:40,247,21,Weekend vibes 🌊☀️ #beach #relax #summer,203,3,1,0,1,750,640,110.11,132.74,114.82,130.54,93
+SYN00118,2025-01-30 12:34:22,196,9,Weekend vibes 🌊☀️ #beach #relax #summer,113,4,5,0,1,1080,1350,168.49,168.74,72.73,85.36,62
+SYN00119,2025-01-30 18:01:04,1005,62,Behind the scenes of our latest shoot 📸 #bts #creative,280,5,1,0,2,640,750,133.66,169.33,139.11,77.59,108
+SYN00120,2025-01-31 00:42:48,1522,96,Loving this beautiful sunset! #nature #photography #mood,105,2,3,0,1,1080,750,109.71,161.78,154.36,112.49,733
+SYN00121,2025-01-31 06:22:47,1018,27,Behind the scenes of our latest shoot 📸 #bts #creative,207,5,1,0,2,1200,1080,126.55,168.13,107.99,236.34,446
+SYN00122,2025-01-31 12:19:12,169,7,Loving this beautiful sunset! #nature #photography #mood,10,10,3,0,2,640,640,92.39,182.51,119.57,181.79,35
+SYN00123,2025-01-31 18:33:47,7485,300,Weekend vibes 🌊☀️ #beach #relax #summer,176,5,5,0,2,640,1350,136.5,81.34,69.11,175.05,2594
+SYN00124,2025-02-01 00:44:55,48,1,Monday motivation 💪 Keep pushing! #gym #fitness #goals,135,5,0,0,1,1080,1080,130.92,108.05,84.53,133.34,23
+SYN00125,2025-02-01 06:24:55,117,1,Throwback to an amazing trip ✈️ #travel #wanderlust,90,7,1,0,1,750,1080,145.82,148.36,103.34,68.71,16
+SYN00126,2025-02-01 12:52:14,495,42,Weekend vibes 🌊☀️ #beach #relax #summer,260,5,3,0,1,1080,1350,156.37,84.58,117.69,156.66,149
+SYN00127,2025-02-01 18:19:22,449,16,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,178,7,1,0,1,1200,1080,133.47,105.47,93.31,0.0,127
+SYN00128,2025-02-02 00:25:22,725,41,Exciting news coming soon... Stay tuned! #teaser #announcement,82,3,3,0,3,750,640,85.71,127.78,102.02,127.59,191
+SYN00129,2025-02-02 06:44:00,2687,99,Loving this beautiful sunset! #nature #photography #mood,150,3,0,1,2,1080,1350,157.97,110.79,110.67,159.4,1167
+SYN00130,2025-02-02 12:06:31,349,33,Loving this beautiful sunset! #nature #photography #mood,79,6,1,0,1,1080,750,130.44,122.64,80.07,116.82,88
+SYN00131,2025-02-02 18:28:18,462,15,Happy birthday to my best friend 🎂❤️ #friends #celebration,271,4,0,0,3,750,750,73.18,74.18,105.59,184.67,58
+SYN00132,2025-02-03 00:06:58,198,10,Behind the scenes of our latest shoot 📸 #bts #creative,254,4,2,1,2,750,1350,139.29,118.49,155.46,45.84,25
+SYN00133,2025-02-03 06:38:56,817,72,Just finished reading this incredible book 📚 #reading #knowledge,12,2,4,1,1,750,1080,141.55,125.36,94.14,182.03,96
+SYN00134,2025-02-03 12:06:18,275,24,Just finished reading this incredible book 📚 #reading #knowledge,72,2,1,1,1,1080,1080,119.25,184.6,83.47,102.9,73
+SYN00135,2025-02-03 18:29:56,275,7,Happy birthday to my best friend 🎂❤️ #friends #celebration,58,3,3,0,1,750,750,124.06,109.25,187.98,175.29,107
+SYN00136,2025-02-04 00:59:21,774,64,Weekend vibes 🌊☀️ #beach #relax #summer,85,4,1,0,3,750,750,112.14,93.99,122.9,155.91,140
+SYN00137,2025-02-04 06:37:58,1397,72,Loving this beautiful sunset! #nature #photography #mood,184,6,2,0,1,750,640,142.48,148.52,87.95,178.13,501
+SYN00138,2025-02-04 12:51:05,29,2,New product launch 🎉🚀 Check link in bio! #marketing #launch,118,4,3,0,3,640,1080,134.2,0.0,137.52,153.9,11
+SYN00139,2025-02-04 18:34:48,622,14,Throwback to an amazing trip ✈️ #travel #wanderlust,192,5,0,1,1,1200,640,102.75,107.31,123.96,141.14,126
+SYN00140,2025-02-05 00:51:39,292,5,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,201,4,2,0,3,750,750,178.54,99.45,95.04,171.48,99
+SYN00141,2025-02-05 06:36:22,1258,95,Monday motivation 💪 Keep pushing! #gym #fitness #goals,74,5,3,1,1,1200,750,110.03,130.44,113.29,112.5,470
+SYN00142,2025-02-05 12:03:20,299,16,Monday motivation 💪 Keep pushing! #gym #fitness #goals,280,8,3,0,3,750,750,48.8,169.85,104.8,137.11,86
+SYN00143,2025-02-05 18:31:03,1922,95,Just finished reading this incredible book 📚 #reading #knowledge,109,4,1,0,3,750,750,115.88,182.05,149.65,109.84,451
+SYN00144,2025-02-06 00:12:59,179,14,Just finished reading this incredible book 📚 #reading #knowledge,41,2,1,1,1,640,640,160.93,129.88,138.85,79.14,62
+SYN00145,2025-02-06 06:49:37,28,2,Happy birthday to my best friend 🎂❤️ #friends #celebration,137,2,2,1,2,640,750,123.8,57.93,40.0,133.71,14
+SYN00146,2025-02-06 12:51:44,1425,35,Loving this beautiful sunset! #nature #photography #mood,52,3,0,1,2,750,1350,80.96,99.43,181.6,118.85,386
+SYN00147,2025-02-06 18:51:59,147,10,Behind the scenes of our latest shoot 📸 #bts #creative,87,6,1,1,3,750,1080,99.16,103.82,104.91,166.56,38
+SYN00148,2025-02-07 00:08:22,61,1,Monday motivation 💪 Keep pushing! #gym #fitness #goals,298,4,4,0,1,750,750,97.57,134.69,175.28,101.35,17
+SYN00149,2025-02-07 06:40:54,411,32,Loving this beautiful sunset! #nature #photography #mood,279,3,1,0,1,1200,1080,112.74,122.25,140.06,75.77,54
+SYN00150,2025-02-07 12:29:11,303,21,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,171,4,3,1,3,750,750,122.15,92.47,123.69,165.94,97
+SYN00151,2025-02-07 18:13:24,1083,104,Throwback to an amazing trip ✈️ #travel #wanderlust,198,3,5,0,2,1200,640,144.82,69.93,111.7,112.85,251
+SYN00152,2025-02-08 00:35:46,1177,19,Throwback to an amazing trip ✈️ #travel #wanderlust,256,8,2,0,1,640,1080,133.85,85.26,211.56,74.39,175
+SYN00153,2025-02-08 06:45:31,452,7,Monday motivation 💪 Keep pushing! #gym #fitness #goals,225,4,2,0,2,1200,640,135.29,83.79,105.49,172.51,129
+SYN00154,2025-02-08 12:31:35,140,5,New product launch 🎉🚀 Check link in bio! #marketing #launch,177,8,1,0,1,750,750,183.38,184.86,91.5,151.7,14
+SYN00155,2025-02-08 18:46:13,569,19,Happy birthday to my best friend 🎂❤️ #friends #celebration,202,4,3,0,2,640,1350,155.82,89.21,94.65,193.2,148
+SYN00156,2025-02-09 00:26:10,492,16,Monday motivation 💪 Keep pushing! #gym #fitness #goals,292,4,1,0,1,1080,1350,153.18,122.41,115.04,94.66,70
+SYN00157,2025-02-09 06:16:00,798,73,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,22,1,2,0,1,640,1350,75.61,158.74,114.98,88.36,88
+SYN00158,2025-02-09 12:44:20,141,5,New product launch 🎉🚀 Check link in bio! #marketing #launch,249,3,2,0,1,1080,1350,107.45,127.8,150.14,61.1,61
+SYN00159,2025-02-09 18:24:45,250,9,Exciting news coming soon... Stay tuned! #teaser #announcement,156,8,1,1,1,1200,1350,82.09,76.56,141.54,84.49,117
+SYN00160,2025-02-10 00:44:50,743,58,Weekend vibes 🌊☀️ #beach #relax #summer,213,6,4,0,1,640,640,106.93,159.4,141.58,92.61,136
+SYN00161,2025-02-10 06:17:08,1802,91,Just finished reading this incredible book 📚 #reading #knowledge,89,6,2,1,1,640,1350,153.85,134.17,107.01,140.74,569
+SYN00162,2025-02-10 12:54:49,1286,103,Just finished reading this incredible book 📚 #reading #knowledge,52,9,1,0,1,640,750,118.22,32.58,138.68,68.18,272
+SYN00163,2025-02-10 18:08:22,445,7,New product launch 🎉🚀 Check link in bio! #marketing #launch,98,4,2,1,1,1200,640,162.17,169.83,142.35,80.15,132
+SYN00164,2025-02-11 00:46:54,225,12,Monday motivation 💪 Keep pushing! #gym #fitness #goals,157,3,0,0,2,750,640,150.79,154.94,112.22,186.35,62
+SYN00165,2025-02-11 06:06:37,655,9,Just finished reading this incredible book 📚 #reading #knowledge,104,8,0,0,1,1200,1350,131.51,133.54,124.77,0.0,136
+SYN00166,2025-02-11 12:14:30,109,2,Loving this beautiful sunset! #nature #photography #mood,160,3,1,1,1,640,1080,162.88,185.39,142.3,131.61,41
+SYN00167,2025-02-11 18:47:22,151,14,Just finished reading this incredible book 📚 #reading #knowledge,11,2,0,1,2,750,750,170.93,154.02,122.39,51.93,23
+SYN00168,2025-02-12 00:06:32,2469,56,Throwback to an amazing trip ✈️ #travel #wanderlust,31,2,2,0,3,640,640,143.63,165.12,125.73,73.76,299
+SYN00169,2025-02-12 06:03:26,654,38,Just finished reading this incredible book 📚 #reading #knowledge,16,7,4,1,2,640,750,136.9,161.46,164.25,174.05,266
+SYN00170,2025-02-12 12:17:18,266,13,Exciting news coming soon... Stay tuned! #teaser #announcement,215,5,2,0,1,1080,1080,149.0,150.28,122.67,113.22,97
+SYN00171,2025-02-12 18:31:21,1091,45,Happy birthday to my best friend 🎂❤️ #friends #celebration,123,6,5,1,2,640,640,87.8,48.36,93.73,229.57,327
+SYN00172,2025-02-13 00:48:59,1890,172,New product launch 🎉🚀 Check link in bio! #marketing #launch,281,5,4,0,3,1200,750,126.47,53.14,67.9,138.21,543
+SYN00173,2025-02-13 06:24:44,237,3,Loving this beautiful sunset! #nature #photography #mood,92,9,4,0,1,1200,1350,129.28,154.03,118.96,72.66,71
+SYN00174,2025-02-13 12:14:23,242,17,Exciting news coming soon... Stay tuned! #teaser #announcement,188,4,2,0,3,1200,640,118.94,169.27,103.4,135.1,67
+SYN00175,2025-02-13 18:46:30,208,20,Throwback to an amazing trip ✈️ #travel #wanderlust,219,5,3,0,1,750,640,106.32,91.79,143.29,160.85,53
+SYN00176,2025-02-14 00:55:12,1283,78,Monday motivation 💪 Keep pushing! #gym #fitness #goals,133,7,3,0,1,1080,640,159.94,75.45,170.22,133.49,385
+SYN00177,2025-02-14 06:09:23,1298,122,Weekend vibes 🌊☀️ #beach #relax #summer,122,3,2,0,1,1080,640,135.1,130.51,78.96,100.31,404
+SYN00178,2025-02-14 12:17:00,2128,31,Throwback to an amazing trip ✈️ #travel #wanderlust,21,8,3,0,2,640,1350,137.83,61.92,84.0,33.9,802
+SYN00179,2025-02-14 18:01:35,1353,65,New product launch 🎉🚀 Check link in bio! #marketing #launch,135,5,2,0,1,640,1080,172.74,113.24,114.15,95.49,520
+SYN00180,2025-02-15 00:32:03,57,2,New product launch 🎉🚀 Check link in bio! #marketing #launch,62,5,1,0,1,1080,1080,124.14,105.8,87.0,185.04,14
+SYN00181,2025-02-15 06:29:17,565,43,New product launch 🎉🚀 Check link in bio! #marketing #launch,292,2,2,1,1,750,750,118.34,111.02,107.23,74.15,150
+SYN00182,2025-02-15 12:42:12,113,11,Exciting news coming soon... Stay tuned! #teaser #announcement,149,8,1,0,1,1200,1350,170.84,195.38,96.23,91.47,28
+SYN00183,2025-02-15 18:57:58,218,7,New product launch 🎉🚀 Check link in bio! #marketing #launch,106,9,1,1,1,640,1350,85.28,94.64,79.73,154.7,69
+SYN00184,2025-02-16 00:37:58,495,34,Happy birthday to my best friend 🎂❤️ #friends #celebration,14,3,6,1,1,1080,750,131.54,122.14,143.91,137.89,139
+SYN00185,2025-02-16 06:46:36,1100,31,Happy birthday to my best friend 🎂❤️ #friends #celebration,66,4,2,0,1,750,1350,107.87,67.51,117.63,51.05,501
+SYN00186,2025-02-16 12:27:58,139,8,Happy birthday to my best friend 🎂❤️ #friends #celebration,78,4,1,1,3,1200,1350,138.78,157.61,179.06,105.11,53
+SYN00187,2025-02-16 18:54:02,25,1,New product launch 🎉🚀 Check link in bio! #marketing #launch,127,4,2,0,1,640,640,147.16,112.82,127.57,173.31,11
+SYN00188,2025-02-17 00:09:00,501,49,Happy birthday to my best friend 🎂❤️ #friends #celebration,68,9,1,0,1,1200,640,148.83,167.13,160.1,111.19,192
+SYN00189,2025-02-17 06:17:39,9627,624,Behind the scenes of our latest shoot 📸 #bts #creative,42,5,2,0,1,1200,640,160.79,21.72,89.49,174.41,4702
+SYN00190,2025-02-17 12:42:52,316,13,Just finished reading this incredible book 📚 #reading #knowledge,59,6,4,0,1,1080,1350,122.42,117.67,89.06,176.95,112
+SYN00191,2025-02-17 18:19:43,427,9,Just finished reading this incredible book 📚 #reading #knowledge,28,7,1,1,1,1080,1350,124.29,125.29,192.73,68.26,207
+SYN00192,2025-02-18 00:28:42,3424,81,New product launch 🎉🚀 Check link in bio! #marketing #launch,223,11,1,0,1,1200,1080,145.8,156.46,93.69,96.72,559
+SYN00193,2025-02-18 06:55:14,819,25,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,206,10,4,0,2,1200,640,156.63,94.32,81.78,139.59,99
+SYN00194,2025-02-18 12:52:37,523,17,Exciting news coming soon... Stay tuned! #teaser #announcement,56,7,4,0,1,640,750,90.99,151.47,74.01,40.8,173
+SYN00195,2025-02-18 18:30:19,686,59,Weekend vibes 🌊☀️ #beach #relax #summer,176,4,2,0,1,750,1350,139.42,98.9,182.05,99.96,338
+SYN00196,2025-02-19 00:43:45,545,33,Exciting news coming soon... Stay tuned! #teaser #announcement,298,5,3,0,1,750,640,118.14,123.75,105.39,134.58,146
+SYN00197,2025-02-19 06:45:29,103,6,Behind the scenes of our latest shoot 📸 #bts #creative,150,4,3,0,2,1200,1080,132.61,156.88,129.12,82.0,19
+SYN00198,2025-02-19 12:43:24,81,2,Exciting news coming soon... Stay tuned! #teaser #announcement,93,5,3,1,2,1080,640,119.3,82.81,120.3,136.46,25
+SYN00199,2025-02-19 18:26:37,3882,339,Behind the scenes of our latest shoot 📸 #bts #creative,191,6,1,1,1,750,1080,108.32,149.62,89.68,82.99,1396
+SYN00200,2025-02-20 00:51:00,503,38,Behind the scenes of our latest shoot 📸 #bts #creative,88,6,1,0,1,1200,1080,99.44,133.4,104.63,82.49,114
+SYN00201,2025-02-20 06:44:53,455,7,Exciting news coming soon... Stay tuned! #teaser #announcement,224,0,0,0,3,1080,1350,125.47,106.65,144.6,143.49,176
+SYN00202,2025-02-20 12:13:15,362,27,Weekend vibes 🌊☀️ #beach #relax #summer,23,4,0,0,1,640,1080,140.75,93.27,72.09,171.56,177
+SYN00203,2025-02-20 18:17:31,1030,61,Behind the scenes of our latest shoot 📸 #bts #creative,224,4,2,0,1,750,1080,111.91,35.97,138.6,78.02,473
+SYN00204,2025-02-21 00:27:23,8488,147,Happy birthday to my best friend 🎂❤️ #friends #celebration,137,7,2,1,1,640,750,165.69,116.79,165.19,55.49,1839
+SYN00205,2025-02-21 06:22:43,757,39,Loving this beautiful sunset! #nature #photography #mood,257,9,3,0,1,1080,1080,203.75,106.72,125.23,108.32,175
+SYN00206,2025-02-21 12:33:01,199,11,Loving this beautiful sunset! #nature #photography #mood,38,3,3,0,3,1200,750,142.39,145.57,161.67,131.01,49
+SYN00207,2025-02-21 18:22:34,344,9,Monday motivation 💪 Keep pushing! #gym #fitness #goals,289,3,3,1,3,640,750,128.76,141.52,67.0,77.57,89
+SYN00208,2025-02-22 00:27:43,1459,139,New product launch 🎉🚀 Check link in bio! #marketing #launch,211,4,2,1,2,1200,640,102.63,162.8,50.95,184.73,204
+SYN00209,2025-02-22 06:25:29,200,17,Throwback to an amazing trip ✈️ #travel #wanderlust,66,3,2,0,1,750,640,141.1,164.27,123.49,103.39,81
+SYN00210,2025-02-22 12:33:58,1122,79,Happy birthday to my best friend 🎂❤️ #friends #celebration,227,5,1,0,1,640,1350,174.32,246.22,94.48,77.18,276
+SYN00211,2025-02-22 18:56:59,25,1,Happy birthday to my best friend 🎂❤️ #friends #celebration,71,7,1,0,1,750,1350,188.45,140.55,145.76,196.93,11
+SYN00212,2025-02-23 00:24:56,306,14,Throwback to an amazing trip ✈️ #travel #wanderlust,166,2,3,0,3,750,1350,171.88,85.58,104.13,166.99,144
+SYN00213,2025-02-23 06:55:02,857,59,New product launch 🎉🚀 Check link in bio! #marketing #launch,211,8,6,0,2,750,1080,155.3,153.05,120.15,77.27,94
+SYN00214,2025-02-23 12:37:17,1852,109,Loving this beautiful sunset! #nature #photography #mood,26,5,0,0,1,750,640,142.31,184.24,117.83,158.02,917
+SYN00215,2025-02-23 18:54:56,151,2,Weekend vibes 🌊☀️ #beach #relax #summer,15,6,2,1,1,750,1080,98.54,139.0,118.95,80.49,58
+SYN00216,2025-02-24 00:23:28,66,4,Behind the scenes of our latest shoot 📸 #bts #creative,67,4,2,1,1,1080,640,127.01,35.03,96.01,144.54,20
+SYN00217,2025-02-24 06:23:20,295,24,Throwback to an amazing trip ✈️ #travel #wanderlust,178,5,2,0,3,640,1080,123.52,142.21,67.24,189.98,75
+SYN00218,2025-02-24 12:21:46,105,5,Weekend vibes 🌊☀️ #beach #relax #summer,91,9,1,0,1,1200,1350,127.2,94.81,107.33,55.6,32
+SYN00219,2025-02-24 18:44:40,337,5,Monday motivation 💪 Keep pushing! #gym #fitness #goals,228,3,2,0,1,1200,640,108.42,67.12,165.75,85.8,77
+SYN00220,2025-02-25 00:44:35,400,32,Behind the scenes of our latest shoot 📸 #bts #creative,186,4,2,1,1,1080,640,152.74,127.47,93.69,86.79,140
+SYN00221,2025-02-25 06:16:12,83,2,Exciting news coming soon... Stay tuned! #teaser #announcement,213,5,2,1,1,1200,750,121.78,58.97,93.5,121.95,11
+SYN00222,2025-02-25 12:29:28,1059,35,Happy birthday to my best friend 🎂❤️ #friends #celebration,80,4,1,0,3,1200,640,119.35,160.93,120.52,131.3,369
+SYN00223,2025-02-25 18:21:22,334,8,Behind the scenes of our latest shoot 📸 #bts #creative,275,3,2,0,3,1200,640,108.52,149.24,73.8,105.99,70
+SYN00224,2025-02-26 00:57:10,1475,59,Exciting news coming soon... Stay tuned! #teaser #announcement,107,9,0,1,3,640,1080,136.97,116.53,150.12,34.32,158
+SYN00225,2025-02-26 06:11:49,44,3,Loving this beautiful sunset! #nature #photography #mood,217,4,2,0,2,1200,1350,174.9,98.0,77.14,54.6,14
+SYN00226,2025-02-26 12:24:39,119,7,Exciting news coming soon... Stay tuned! #teaser #announcement,11,5,2,0,1,640,750,129.69,112.64,104.87,70.24,39
+SYN00227,2025-02-26 18:23:54,750,21,Exciting news coming soon... Stay tuned! #teaser #announcement,133,4,3,0,1,1200,1080,138.45,79.56,203.86,135.2,203
+SYN00228,2025-02-27 00:10:48,155,14,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,289,5,0,1,1,1200,640,188.06,116.92,75.01,47.22,20
+SYN00229,2025-02-27 06:05:17,331,30,Throwback to an amazing trip ✈️ #travel #wanderlust,83,5,1,0,2,640,1080,166.1,6.22,166.53,68.88,151
+SYN00230,2025-02-27 12:54:56,404,36,Behind the scenes of our latest shoot 📸 #bts #creative,175,9,2,1,1,1080,1350,147.63,123.55,119.24,58.99,139
+SYN00231,2025-02-27 18:20:57,488,15,Throwback to an amazing trip ✈️ #travel #wanderlust,31,5,5,0,2,1200,750,146.37,124.57,124.18,125.36,71
+SYN00232,2025-02-28 00:11:23,179,9,Behind the scenes of our latest shoot 📸 #bts #creative,163,8,2,1,1,750,1080,111.91,153.81,86.67,160.93,54
+SYN00233,2025-02-28 06:11:03,483,48,Happy birthday to my best friend 🎂❤️ #friends #celebration,228,5,3,0,1,750,640,108.97,131.99,142.96,116.94,144
+SYN00234,2025-02-28 12:33:18,158,13,Just finished reading this incredible book 📚 #reading #knowledge,166,2,3,0,2,1080,1080,134.24,159.09,102.19,199.71,20
+SYN00235,2025-02-28 18:57:25,906,11,Throwback to an amazing trip ✈️ #travel #wanderlust,239,3,0,0,3,750,640,135.0,141.88,74.83,116.93,311
+SYN00236,2025-03-01 00:27:11,351,6,Throwback to an amazing trip ✈️ #travel #wanderlust,29,2,2,1,1,640,750,104.51,161.46,165.95,105.76,149
+SYN00237,2025-03-01 06:24:55,486,25,Happy birthday to my best friend 🎂❤️ #friends #celebration,50,5,1,1,1,1200,750,151.1,224.86,101.5,74.71,194
+SYN00238,2025-03-01 12:55:04,8812,809,Behind the scenes of our latest shoot 📸 #bts #creative,157,3,1,0,3,1200,1080,121.68,136.8,49.92,119.13,1597
+SYN00239,2025-03-01 18:18:56,107,6,Happy birthday to my best friend 🎂❤️ #friends #celebration,117,3,2,0,2,1200,750,163.82,127.36,105.6,72.8,48
+SYN00240,2025-03-02 00:30:53,2135,117,Weekend vibes 🌊☀️ #beach #relax #summer,93,6,2,0,1,1200,1350,128.34,167.48,143.28,65.95,506
+SYN00241,2025-03-02 06:25:20,17,0,Exciting news coming soon... Stay tuned! #teaser #announcement,299,6,2,0,1,750,1080,125.68,101.27,137.69,64.66,8
+SYN00242,2025-03-02 12:41:29,33,2,Happy birthday to my best friend 🎂❤️ #friends #celebration,143,6,1,1,1,750,640,101.88,115.23,92.57,99.91,4
+SYN00243,2025-03-02 18:09:23,91,8,Behind the scenes of our latest shoot 📸 #bts #creative,216,5,3,0,1,750,1080,105.16,136.84,80.79,87.5,27
+SYN00244,2025-03-03 00:21:31,98,4,Loving this beautiful sunset! #nature #photography #mood,292,4,6,0,3,640,640,169.53,122.9,67.18,229.46,33
+SYN00245,2025-03-03 06:59:41,515,41,Happy birthday to my best friend 🎂❤️ #friends #celebration,275,2,1,0,1,750,750,138.07,122.72,114.2,119.42,103
+SYN00246,2025-03-03 12:57:37,571,55,New product launch 🎉🚀 Check link in bio! #marketing #launch,82,6,4,0,1,750,640,141.68,155.99,120.28,118.68,233
+SYN00247,2025-03-03 18:57:38,297,8,Happy birthday to my best friend 🎂❤️ #friends #celebration,57,5,1,1,1,1200,640,178.02,52.16,139.81,85.16,104
+SYN00248,2025-03-04 00:53:04,337,19,Throwback to an amazing trip ✈️ #travel #wanderlust,242,4,2,0,1,750,640,90.47,201.34,109.78,247.95,36
+SYN00249,2025-03-04 06:27:16,760,27,Weekend vibes 🌊☀️ #beach #relax #summer,109,4,0,0,1,1080,640,150.14,139.44,108.75,68.42,261
+SYN00250,2025-03-04 12:49:59,1096,89,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,68,4,3,1,1,1080,1350,82.36,103.99,105.25,88.68,325
+SYN00251,2025-03-04 18:52:32,82,5,Happy birthday to my best friend 🎂❤️ #friends #celebration,267,7,1,0,1,1200,640,116.87,185.12,120.34,154.96,15
+SYN00252,2025-03-05 00:11:38,261,18,Just finished reading this incredible book 📚 #reading #knowledge,74,4,1,0,1,750,1080,95.65,124.14,110.32,119.11,130
+SYN00253,2025-03-05 06:36:00,371,30,New product launch 🎉🚀 Check link in bio! #marketing #launch,92,5,1,0,1,1080,1350,155.76,125.2,147.87,52.71,170
+SYN00254,2025-03-05 12:00:01,722,33,Loving this beautiful sunset! #nature #photography #mood,163,4,1,0,1,1080,640,73.31,111.41,125.88,111.23,157
+SYN00255,2025-03-05 18:10:41,160,15,Happy birthday to my best friend 🎂❤️ #friends #celebration,275,3,0,0,2,640,640,123.1,178.71,118.78,140.59,51
+SYN00256,2025-03-06 00:37:47,362,21,Exciting news coming soon... Stay tuned! #teaser #announcement,88,6,3,0,1,1200,640,95.24,119.63,113.54,133.04,82
+SYN00257,2025-03-06 06:26:29,418,10,Exciting news coming soon... Stay tuned! #teaser #announcement,159,7,0,0,1,1080,1350,104.36,97.66,82.04,139.75,171
+SYN00258,2025-03-06 12:14:14,173,13,New product launch 🎉🚀 Check link in bio! #marketing #launch,57,8,0,0,1,1080,640,108.98,159.95,114.98,208.36,82
+SYN00259,2025-03-06 18:29:19,168,14,Throwback to an amazing trip ✈️ #travel #wanderlust,257,3,4,0,3,1200,640,169.57,167.32,92.37,122.22,41
+SYN00260,2025-03-07 00:54:56,454,17,Monday motivation 💪 Keep pushing! #gym #fitness #goals,287,3,3,0,3,750,640,119.94,184.26,127.13,145.8,192
+SYN00261,2025-03-07 06:40:32,345,30,Throwback to an amazing trip ✈️ #travel #wanderlust,107,6,3,1,1,1200,750,181.82,145.34,107.69,0.91,103
+SYN00262,2025-03-07 12:57:54,736,67,New product launch 🎉🚀 Check link in bio! #marketing #launch,34,3,1,0,2,640,1080,188.1,165.85,173.25,193.95,190
+SYN00263,2025-03-07 18:27:41,114,4,Throwback to an amazing trip ✈️ #travel #wanderlust,293,3,1,1,1,640,640,193.41,109.63,70.83,112.92,54
+SYN00264,2025-03-08 00:19:13,265,26,Exciting news coming soon... Stay tuned! #teaser #announcement,77,3,3,0,1,640,1080,128.24,161.03,6.48,70.94,81
+SYN00265,2025-03-08 06:17:56,306,7,Weekend vibes 🌊☀️ #beach #relax #summer,16,4,0,0,1,1080,750,136.31,149.7,124.37,101.21,88
+SYN00266,2025-03-08 12:28:27,1071,30,Monday motivation 💪 Keep pushing! #gym #fitness #goals,146,4,3,0,1,750,750,141.34,141.22,92.49,139.81,395
+SYN00267,2025-03-08 18:46:17,131,3,Exciting news coming soon... Stay tuned! #teaser #announcement,173,1,3,1,1,640,640,118.98,57.72,120.64,156.56,27
+SYN00268,2025-03-09 00:28:15,535,48,Loving this beautiful sunset! #nature #photography #mood,92,5,2,0,2,1200,1080,142.73,104.47,71.75,105.71,123
+SYN00269,2025-03-09 06:28:53,546,38,Exciting news coming soon... Stay tuned! #teaser #announcement,147,10,1,0,2,640,1350,101.94,118.17,181.81,137.06,258
+SYN00270,2025-03-09 12:23:59,2909,69,Throwback to an amazing trip ✈️ #travel #wanderlust,82,4,4,1,1,1080,640,73.74,141.26,101.47,98.16,1080
+SYN00271,2025-03-09 18:38:14,120,6,Weekend vibes 🌊☀️ #beach #relax #summer,246,9,2,1,1,640,1350,151.42,216.03,90.22,132.12,52
+SYN00272,2025-03-10 00:13:55,183,12,Monday motivation 💪 Keep pushing! #gym #fitness #goals,55,2,3,0,1,750,750,119.51,154.37,181.17,119.28,38
+SYN00273,2025-03-10 06:58:30,131,2,Happy birthday to my best friend 🎂❤️ #friends #celebration,115,5,2,1,1,640,750,100.7,87.6,144.41,123.54,42
+SYN00274,2025-03-10 12:03:22,54,5,Monday motivation 💪 Keep pushing! #gym #fitness #goals,297,9,3,0,3,750,1080,104.49,100.79,163.63,96.01,26
+SYN00275,2025-03-10 18:54:15,3353,276,Exciting news coming soon... Stay tuned! #teaser #announcement,271,8,0,0,2,750,1350,175.45,175.59,108.97,128.16,763
+SYN00276,2025-03-11 00:02:02,91,5,Happy birthday to my best friend 🎂❤️ #friends #celebration,185,2,5,0,3,1200,1350,143.92,99.03,116.64,72.81,15
+SYN00277,2025-03-11 06:06:40,151,15,New product launch 🎉🚀 Check link in bio! #marketing #launch,175,3,3,0,2,750,640,84.33,160.75,94.11,118.76,46
+SYN00278,2025-03-11 12:12:46,1957,93,Behind the scenes of our latest shoot 📸 #bts #creative,154,3,2,0,1,1080,1080,94.39,124.69,90.03,81.45,499
+SYN00279,2025-03-11 18:04:53,49,5,Exciting news coming soon... Stay tuned! #teaser #announcement,292,4,4,1,1,1080,1080,121.24,113.34,128.94,65.29,8
+SYN00280,2025-03-12 00:38:47,1000,70,Just finished reading this incredible book 📚 #reading #knowledge,63,2,1,0,1,750,1350,144.29,99.64,102.1,78.25,455
+SYN00281,2025-03-12 06:48:51,74,5,Exciting news coming soon... Stay tuned! #teaser #announcement,187,6,2,0,1,750,750,106.16,0.0,192.73,100.64,37
+SYN00282,2025-03-12 12:03:17,1801,45,New product launch 🎉🚀 Check link in bio! #marketing #launch,253,2,1,1,2,640,1080,124.81,141.59,144.49,86.22,590
+SYN00283,2025-03-12 18:50:29,30,3,Monday motivation 💪 Keep pushing! #gym #fitness #goals,136,6,2,0,1,640,750,133.44,77.91,180.91,127.83,12
+SYN00284,2025-03-13 00:32:10,49,2,Loving this beautiful sunset! #nature #photography #mood,280,5,0,1,1,1200,640,134.06,63.27,37.0,113.59,22
+SYN00285,2025-03-13 06:59:42,210,5,Happy birthday to my best friend 🎂❤️ #friends #celebration,141,6,1,1,2,640,1080,58.15,129.91,181.34,155.66,80
+SYN00286,2025-03-13 12:46:39,1295,14,Just finished reading this incredible book 📚 #reading #knowledge,102,4,2,1,3,1080,1080,136.65,161.18,31.53,106.2,152
+SYN00287,2025-03-13 18:36:31,389,23,Behind the scenes of our latest shoot 📸 #bts #creative,82,3,2,1,1,640,640,78.01,52.13,70.87,118.13,63
+SYN00288,2025-03-14 00:10:08,270,16,New product launch 🎉🚀 Check link in bio! #marketing #launch,257,3,2,0,2,1200,1080,121.41,160.14,53.66,193.97,35
+SYN00289,2025-03-14 06:54:32,2029,152,Behind the scenes of our latest shoot 📸 #bts #creative,282,2,3,0,1,1200,1350,114.96,83.87,123.51,90.25,211
+SYN00290,2025-03-14 12:19:07,5358,483,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,52,7,1,0,1,750,1350,97.64,145.96,114.36,97.17,1192
+SYN00291,2025-03-14 18:03:06,904,16,Just finished reading this incredible book 📚 #reading #knowledge,50,3,2,0,1,1200,640,155.3,143.16,142.82,164.16,232
+SYN00292,2025-03-15 00:56:37,191,14,Just finished reading this incredible book 📚 #reading #knowledge,179,7,1,0,1,750,750,96.28,111.73,111.9,66.94,38
+SYN00293,2025-03-15 06:41:51,244,7,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,221,3,3,0,2,1080,750,114.31,121.19,157.88,169.19,31
+SYN00294,2025-03-15 12:57:00,86,8,Just finished reading this incredible book 📚 #reading #knowledge,177,4,1,1,1,1080,1080,156.36,104.15,82.36,99.34,27
+SYN00295,2025-03-15 18:29:54,455,38,Exciting news coming soon... Stay tuned! #teaser #announcement,48,4,1,1,2,640,750,113.45,130.54,158.69,72.5,95
+SYN00296,2025-03-16 00:10:59,57,3,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,254,6,2,0,3,1200,750,107.24,130.19,113.92,150.73,24
+SYN00297,2025-03-16 06:46:51,782,58,Monday motivation 💪 Keep pushing! #gym #fitness #goals,160,4,1,0,1,1080,640,121.96,83.04,197.46,98.7,81
+SYN00298,2025-03-16 12:50:02,4477,171,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,120,2,4,0,2,750,750,146.22,65.69,145.52,192.09,1956
+SYN00299,2025-03-16 18:32:35,954,50,Monday motivation 💪 Keep pushing! #gym #fitness #goals,56,5,1,1,1,1200,750,173.39,160.33,104.37,113.65,460
+SYN00300,2025-03-17 00:40:50,230,19,Loving this beautiful sunset! #nature #photography #mood,72,5,1,0,1,1200,750,101.92,128.16,113.81,113.32,89
+SYN00301,2025-03-17 06:22:49,759,39,Throwback to an amazing trip ✈️ #travel #wanderlust,234,4,1,0,2,750,1350,104.35,154.79,79.68,83.63,299
+SYN00302,2025-03-17 12:33:06,2820,119,Just finished reading this incredible book 📚 #reading #knowledge,78,6,1,0,2,1200,1350,121.71,93.18,127.58,103.4,1335
+SYN00303,2025-03-17 18:25:34,2656,145,Happy birthday to my best friend 🎂❤️ #friends #celebration,299,5,2,0,1,1200,640,136.9,87.02,104.35,97.73,488
+SYN00304,2025-03-18 00:02:26,121,10,Happy birthday to my best friend 🎂❤️ #friends #celebration,212,2,3,1,3,1080,1080,106.89,79.53,140.35,169.91,60
+SYN00305,2025-03-18 06:53:39,744,30,Throwback to an amazing trip ✈️ #travel #wanderlust,70,4,3,0,1,750,640,150.66,112.77,68.17,123.03,305
+SYN00306,2025-03-18 12:48:31,334,9,Weekend vibes 🌊☀️ #beach #relax #summer,170,4,4,0,3,1080,1080,102.48,129.3,103.46,141.75,130
+SYN00307,2025-03-18 18:28:54,1062,79,Exciting news coming soon... Stay tuned! #teaser #announcement,25,6,3,1,1,750,1080,72.97,98.25,74.42,114.43,260
+SYN00308,2025-03-19 00:30:43,639,54,Just finished reading this incredible book 📚 #reading #knowledge,103,6,0,1,1,640,750,145.95,182.59,76.59,91.51,203
+SYN00309,2025-03-19 06:08:08,23,0,Just finished reading this incredible book 📚 #reading #knowledge,147,6,1,1,1,1200,750,149.43,94.31,136.21,126.69,8
+SYN00310,2025-03-19 12:49:36,266,8,Throwback to an amazing trip ✈️ #travel #wanderlust,47,5,1,0,1,1200,640,161.34,129.95,154.36,181.58,93
+SYN00311,2025-03-19 18:32:39,512,12,Monday motivation 💪 Keep pushing! #gym #fitness #goals,136,6,1,0,1,1080,640,70.24,84.68,33.36,62.82,196
+SYN00312,2025-03-20 00:27:43,72,3,Exciting news coming soon... Stay tuned! #teaser #announcement,284,4,3,0,2,1200,640,110.03,93.08,180.17,128.88,10
+SYN00313,2025-03-20 06:43:18,810,41,New product launch 🎉🚀 Check link in bio! #marketing #launch,173,8,3,0,1,1200,1350,122.47,116.55,164.14,177.35,196
+SYN00314,2025-03-20 12:39:45,65,5,Happy birthday to my best friend 🎂❤️ #friends #celebration,86,6,3,0,1,1080,1350,182.71,86.69,67.87,73.34,18
+SYN00315,2025-03-20 18:48:39,155,11,New product launch 🎉🚀 Check link in bio! #marketing #launch,183,2,2,0,1,1080,1350,125.22,123.58,143.94,151.49,32
+SYN00316,2025-03-21 00:10:40,2017,133,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,100,5,2,0,1,750,1350,89.6,137.61,98.89,151.54,341
+SYN00317,2025-03-21 06:30:02,140,6,Monday motivation 💪 Keep pushing! #gym #fitness #goals,247,5,3,1,2,640,1350,138.9,163.73,111.57,51.76,22
+SYN00318,2025-03-21 12:42:00,803,69,Weekend vibes 🌊☀️ #beach #relax #summer,273,9,1,0,2,1080,750,169.28,76.8,136.07,159.97,198
+SYN00319,2025-03-21 18:32:49,49,3,New product launch 🎉🚀 Check link in bio! #marketing #launch,188,7,3,1,3,750,1080,162.9,126.71,131.8,83.26,15
+SYN00320,2025-03-22 00:36:38,4903,481,Happy birthday to my best friend 🎂❤️ #friends #celebration,218,3,2,0,1,1080,1350,146.85,117.52,94.95,126.15,614
+SYN00321,2025-03-22 06:23:58,280,19,Happy birthday to my best friend 🎂❤️ #friends #celebration,82,9,5,0,1,750,640,137.88,46.07,94.8,156.09,134
+SYN00322,2025-03-22 12:56:09,452,10,Happy birthday to my best friend 🎂❤️ #friends #celebration,116,6,2,0,1,640,1080,61.97,74.85,96.86,164.0,184
+SYN00323,2025-03-22 18:27:14,500,35,Loving this beautiful sunset! #nature #photography #mood,293,3,2,1,3,750,1350,130.77,139.0,155.0,40.89,196
+SYN00324,2025-03-23 00:04:22,836,33,Just finished reading this incredible book 📚 #reading #knowledge,191,8,1,0,2,750,1350,135.34,65.89,49.84,190.49,141
+SYN00325,2025-03-23 06:29:47,65,5,New product launch 🎉🚀 Check link in bio! #marketing #launch,46,4,2,1,1,1200,750,125.2,117.06,109.33,173.81,22
+SYN00326,2025-03-23 12:36:31,401,7,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,146,7,4,0,1,1080,750,151.21,35.1,170.04,157.34,125
+SYN00327,2025-03-23 18:39:53,183,5,New product launch 🎉🚀 Check link in bio! #marketing #launch,65,10,1,1,2,750,750,124.72,115.88,139.63,126.27,90
+SYN00328,2025-03-24 00:10:23,53,5,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,196,6,1,0,2,1080,1350,118.94,37.86,151.78,90.39,21
+SYN00329,2025-03-24 06:16:56,1319,40,Happy birthday to my best friend 🎂❤️ #friends #celebration,267,6,1,1,3,750,750,161.17,95.82,109.82,61.26,436
+SYN00330,2025-03-24 12:14:40,264,23,Exciting news coming soon... Stay tuned! #teaser #announcement,67,3,3,0,1,1200,1350,117.59,102.49,74.28,36.93,116
+SYN00331,2025-03-24 18:34:09,540,19,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,132,4,0,1,3,1200,1080,131.94,124.92,116.95,139.0,88
+SYN00332,2025-03-25 00:49:04,501,34,Monday motivation 💪 Keep pushing! #gym #fitness #goals,197,2,3,0,1,640,1080,156.93,109.9,90.89,157.31,53
+SYN00333,2025-03-25 06:22:07,270,20,Just finished reading this incredible book 📚 #reading #knowledge,239,6,0,0,3,750,1350,99.68,70.56,193.07,106.19,102
+SYN00334,2025-03-25 12:38:21,4316,242,Just finished reading this incredible book 📚 #reading #knowledge,177,6,1,1,3,1200,640,96.42,71.31,109.46,89.26,601
+SYN00335,2025-03-25 18:07:32,381,14,Loving this beautiful sunset! #nature #photography #mood,123,5,0,0,2,1080,1350,170.74,55.44,137.31,113.15,56
+SYN00336,2025-03-26 00:51:48,62,2,Behind the scenes of our latest shoot 📸 #bts #creative,261,5,0,0,2,750,1080,112.22,128.26,174.58,81.18,25
+SYN00337,2025-03-26 06:19:43,250,3,New product launch 🎉🚀 Check link in bio! #marketing #launch,116,5,0,1,1,750,1080,150.77,126.49,76.61,110.97,52
+SYN00338,2025-03-26 12:51:02,735,27,Throwback to an amazing trip ✈️ #travel #wanderlust,46,5,1,0,1,640,1350,76.74,146.78,35.21,78.6,258
+SYN00339,2025-03-26 18:34:16,764,53,Loving this beautiful sunset! #nature #photography #mood,101,5,2,0,1,1080,1350,54.91,99.99,132.15,137.54,357
+SYN00340,2025-03-27 00:55:04,109,10,Throwback to an amazing trip ✈️ #travel #wanderlust,27,2,1,0,1,640,1350,140.93,50.63,138.74,165.97,25
+SYN00341,2025-03-27 06:52:50,1231,109,Behind the scenes of our latest shoot 📸 #bts #creative,72,3,3,1,1,750,1080,126.17,107.36,100.51,132.88,230
+SYN00342,2025-03-27 12:28:02,49,4,Just finished reading this incredible book 📚 #reading #knowledge,159,1,2,0,1,640,640,141.21,120.44,74.53,106.38,7
+SYN00343,2025-03-27 18:47:43,1592,129,Monday motivation 💪 Keep pushing! #gym #fitness #goals,148,3,4,0,3,750,1350,186.24,73.41,125.84,154.51,242
+SYN00344,2025-03-28 00:37:35,83,6,Happy birthday to my best friend 🎂❤️ #friends #celebration,195,3,0,0,1,750,1080,92.88,77.21,114.17,110.85,10
+SYN00345,2025-03-28 06:19:14,308,10,Happy birthday to my best friend 🎂❤️ #friends #celebration,194,5,3,1,2,640,1350,131.15,138.04,126.28,153.08,42
+SYN00346,2025-03-28 12:06:43,1447,133,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,214,6,4,1,2,640,1080,174.32,124.02,75.35,81.37,395
+SYN00347,2025-03-28 18:36:39,466,33,Loving this beautiful sunset! #nature #photography #mood,269,5,1,1,1,750,1350,97.21,165.31,126.37,87.2,106
+SYN00348,2025-03-29 00:35:01,1075,65,Behind the scenes of our latest shoot 📸 #bts #creative,223,4,4,0,1,640,1080,112.46,188.88,143.68,65.5,411
+SYN00349,2025-03-29 06:53:11,848,17,Monday motivation 💪 Keep pushing! #gym #fitness #goals,265,5,2,0,1,640,1350,76.98,59.89,62.29,89.05,380
+SYN00350,2025-03-29 12:28:16,1888,95,Happy birthday to my best friend 🎂❤️ #friends #celebration,144,6,0,0,2,750,750,197.14,103.25,166.11,154.16,781
+SYN00351,2025-03-29 18:10:27,1443,74,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,70,3,1,0,1,1080,1350,63.86,124.95,123.91,70.77,451
+SYN00352,2025-03-30 00:09:46,234,21,New product launch 🎉🚀 Check link in bio! #marketing #launch,97,1,1,1,1,640,1080,153.96,134.54,144.78,6.29,33
+SYN00353,2025-03-30 06:27:28,862,51,Just finished reading this incredible book 📚 #reading #knowledge,216,3,2,0,2,640,1350,90.41,160.64,70.24,91.35,331
+SYN00354,2025-03-30 12:24:03,65,3,New product launch 🎉🚀 Check link in bio! #marketing #launch,138,5,2,0,1,1200,640,98.47,149.14,138.89,57.18,16
+SYN00355,2025-03-30 18:24:05,376,37,Just finished reading this incredible book 📚 #reading #knowledge,12,5,3,0,2,1080,1350,161.92,165.54,57.44,87.3,50
+SYN00356,2025-03-31 00:01:43,1077,22,New product launch 🎉🚀 Check link in bio! #marketing #launch,251,4,2,0,1,640,1350,107.72,122.45,81.81,204.81,471
+SYN00357,2025-03-31 06:04:13,474,23,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,130,3,3,0,2,750,1350,149.55,94.86,124.22,70.0,112
+SYN00358,2025-03-31 12:54:58,690,10,Monday motivation 💪 Keep pushing! #gym #fitness #goals,111,5,1,0,3,1200,640,171.4,198.0,105.34,138.51,129
+SYN00359,2025-03-31 18:53:03,312,24,Loving this beautiful sunset! #nature #photography #mood,47,4,1,0,2,1200,640,136.02,126.13,115.96,106.39,140
+SYN00360,2025-04-01 00:42:37,1564,145,Just finished reading this incredible book 📚 #reading #knowledge,142,5,3,0,1,1200,640,156.68,110.33,182.46,126.76,721
+SYN00361,2025-04-01 06:24:56,366,13,Behind the scenes of our latest shoot 📸 #bts #creative,211,9,1,1,1,640,750,132.42,77.11,115.41,87.08,86
+SYN00362,2025-04-01 12:01:38,231,20,Throwback to an amazing trip ✈️ #travel #wanderlust,30,3,3,0,2,750,640,133.81,126.38,139.84,162.26,56
+SYN00363,2025-04-01 18:36:40,1169,42,Monday motivation 💪 Keep pushing! #gym #fitness #goals,251,6,1,0,1,1200,750,110.95,160.18,112.66,129.21,388
+SYN00364,2025-04-02 00:31:24,75,7,Monday motivation 💪 Keep pushing! #gym #fitness #goals,118,3,2,0,1,1080,1350,187.87,99.98,111.63,130.46,30
+SYN00365,2025-04-02 06:49:21,736,57,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,93,8,1,1,2,1200,750,152.29,114.66,80.76,114.45,92
+SYN00366,2025-04-02 12:31:59,115,9,Throwback to an amazing trip ✈️ #travel #wanderlust,92,5,2,1,1,1200,1350,145.65,129.97,127.88,166.52,39
+SYN00367,2025-04-02 18:14:37,1870,22,Weekend vibes 🌊☀️ #beach #relax #summer,78,5,4,0,1,1080,750,153.11,138.89,203.74,135.21,900
+SYN00368,2025-04-03 00:05:37,295,29,Monday motivation 💪 Keep pushing! #gym #fitness #goals,138,3,2,0,3,1200,640,109.68,109.61,118.08,126.69,60
+SYN00369,2025-04-03 06:47:49,474,36,Behind the scenes of our latest shoot 📸 #bts #creative,205,5,2,0,1,1200,640,157.93,104.26,105.65,139.37,220
+SYN00370,2025-04-03 12:53:54,662,25,Monday motivation 💪 Keep pushing! #gym #fitness #goals,149,2,3,0,1,1080,750,176.68,99.57,154.9,30.8,318
+SYN00371,2025-04-03 18:15:56,40,3,Exciting news coming soon... Stay tuned! #teaser #announcement,292,4,3,0,2,640,750,88.58,75.74,150.8,118.45,8
+SYN00372,2025-04-04 00:28:24,185,7,Just finished reading this incredible book 📚 #reading #knowledge,243,8,1,0,3,1080,640,146.25,89.19,130.37,107.12,74
+SYN00373,2025-04-04 06:02:40,1411,125,Happy birthday to my best friend 🎂❤️ #friends #celebration,32,4,2,0,1,640,1350,131.88,88.12,104.21,162.59,276
+SYN00374,2025-04-04 12:26:43,1143,23,Monday motivation 💪 Keep pushing! #gym #fitness #goals,162,6,1,0,2,640,1350,114.42,58.31,155.05,78.45,452
+SYN00375,2025-04-04 18:47:28,567,42,Monday motivation 💪 Keep pushing! #gym #fitness #goals,286,8,3,0,2,640,1350,97.2,159.72,119.23,119.05,238
+SYN00376,2025-04-05 00:06:37,80,5,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,70,2,3,0,1,1080,1350,161.56,134.38,146.98,196.57,16
+SYN00377,2025-04-05 06:21:40,815,15,Behind the scenes of our latest shoot 📸 #bts #creative,61,3,1,0,1,1080,1080,136.24,125.69,86.32,108.84,315
+SYN00378,2025-04-05 12:13:35,950,30,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,162,7,3,0,1,640,1350,123.79,172.18,94.47,50.14,404
+SYN00379,2025-04-05 18:25:27,427,5,Loving this beautiful sunset! #nature #photography #mood,246,4,1,0,2,1080,1080,146.27,148.71,118.39,207.83,104
+SYN00380,2025-04-06 00:31:59,1751,91,Just finished reading this incredible book 📚 #reading #knowledge,41,8,2,0,2,640,1080,126.18,88.42,71.77,77.8,293
+SYN00381,2025-04-06 06:23:35,178,7,Behind the scenes of our latest shoot 📸 #bts #creative,64,4,3,1,1,1080,640,108.88,166.94,102.05,63.21,24
+SYN00382,2025-04-06 12:19:18,219,14,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,45,4,3,1,2,750,640,133.87,158.89,70.22,64.98,72
+SYN00383,2025-04-06 18:20:18,20,1,Throwback to an amazing trip ✈️ #travel #wanderlust,119,4,3,1,2,1080,750,129.16,75.28,60.93,142.74,10
+SYN00384,2025-04-07 00:06:40,1217,45,Throwback to an amazing trip ✈️ #travel #wanderlust,186,6,0,0,1,1080,1350,76.77,156.11,200.26,168.4,522
+SYN00385,2025-04-07 06:10:39,588,45,Monday motivation 💪 Keep pushing! #gym #fitness #goals,106,7,0,0,2,1080,1350,111.11,101.31,93.69,189.22,161
+SYN00386,2025-04-07 12:51:44,54,1,Happy birthday to my best friend 🎂❤️ #friends #celebration,222,2,5,0,1,640,640,92.07,159.89,96.76,110.69,17
+SYN00387,2025-04-07 18:45:35,49,4,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,146,5,0,1,3,640,640,80.46,106.48,117.81,65.59,10
+SYN00388,2025-04-08 00:07:39,142,12,Loving this beautiful sunset! #nature #photography #mood,15,5,1,0,1,750,640,144.03,98.67,77.84,84.35,23
+SYN00389,2025-04-08 06:15:54,1046,73,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,118,5,0,0,2,750,750,109.94,102.79,97.44,111.51,306
+SYN00390,2025-04-08 12:07:49,281,18,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,44,4,3,0,2,1200,1350,161.24,81.11,179.2,109.05,80
+SYN00391,2025-04-08 18:57:26,154,14,Exciting news coming soon... Stay tuned! #teaser #announcement,48,6,1,1,1,750,750,75.14,60.79,127.53,168.87,48
+SYN00392,2025-04-09 00:17:25,121,3,Happy birthday to my best friend 🎂❤️ #friends #celebration,159,4,3,1,3,640,1080,121.07,20.04,149.51,50.71,58
+SYN00393,2025-04-09 06:46:37,114,2,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,127,5,1,1,2,750,1080,111.52,77.81,170.08,59.8,39
+SYN00394,2025-04-09 12:28:13,40,1,New product launch 🎉🚀 Check link in bio! #marketing #launch,270,4,7,0,3,750,1350,82.66,225.22,122.37,96.06,14
+SYN00395,2025-04-09 18:34:45,95,8,New product launch 🎉🚀 Check link in bio! #marketing #launch,96,3,3,0,1,1080,640,130.15,139.13,107.26,126.61,14
+SYN00396,2025-04-10 00:37:57,112,1,Monday motivation 💪 Keep pushing! #gym #fitness #goals,85,3,2,1,1,750,640,85.28,194.57,64.82,90.08,56
+SYN00397,2025-04-10 06:57:16,915,57,Loving this beautiful sunset! #nature #photography #mood,223,4,1,0,3,1200,750,136.68,107.27,101.6,86.42,374
+SYN00398,2025-04-10 12:09:22,331,33,Happy birthday to my best friend 🎂❤️ #friends #celebration,294,3,2,1,2,1080,1080,151.62,101.27,109.31,162.82,149
+SYN00399,2025-04-10 18:41:25,150,13,Loving this beautiful sunset! #nature #photography #mood,248,7,2,0,2,640,1080,138.03,188.66,86.75,131.24,40
+SYN00400,2025-04-11 00:29:59,6449,367,Throwback to an amazing trip ✈️ #travel #wanderlust,174,7,4,0,3,1200,1350,141.82,135.03,169.08,65.69,1940
+SYN00401,2025-04-11 06:55:54,182,3,Behind the scenes of our latest shoot 📸 #bts #creative,96,6,1,1,1,640,1080,160.94,81.79,153.58,87.06,56
+SYN00402,2025-04-11 12:34:34,1637,139,Happy birthday to my best friend 🎂❤️ #friends #celebration,150,5,5,0,1,1200,640,129.2,145.32,149.49,133.26,291
+SYN00403,2025-04-11 18:03:45,2822,180,Exciting news coming soon... Stay tuned! #teaser #announcement,169,4,1,1,1,1080,640,105.22,170.04,110.93,53.25,1060
+SYN00404,2025-04-12 00:55:48,61,1,Happy birthday to my best friend 🎂❤️ #friends #celebration,55,4,2,0,2,1200,640,111.73,62.89,78.84,132.98,28
+SYN00405,2025-04-12 06:13:17,441,8,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,121,7,1,1,2,1200,1350,112.38,138.59,161.48,94.53,73
+SYN00406,2025-04-12 12:38:51,217,20,Just finished reading this incredible book 📚 #reading #knowledge,54,6,2,0,3,750,750,98.7,65.53,126.74,126.33,29
+SYN00407,2025-04-12 18:48:46,197,14,Exciting news coming soon... Stay tuned! #teaser #announcement,256,3,2,0,1,640,1080,153.53,167.87,142.06,115.39,78
+SYN00408,2025-04-13 00:15:59,786,67,Monday motivation 💪 Keep pushing! #gym #fitness #goals,113,4,0,0,2,1080,1350,145.81,129.23,136.67,59.72,164
+SYN00409,2025-04-13 06:25:04,191,17,Loving this beautiful sunset! #nature #photography #mood,94,4,4,0,3,1200,750,80.05,145.19,125.87,81.35,67
+SYN00410,2025-04-13 12:07:32,222,14,New product launch 🎉🚀 Check link in bio! #marketing #launch,143,4,2,0,2,640,1350,105.21,111.3,184.99,175.13,84
+SYN00411,2025-04-13 18:51:07,330,19,Exciting news coming soon... Stay tuned! #teaser #announcement,117,7,3,1,1,640,1080,97.24,48.74,91.99,216.71,75
+SYN00412,2025-04-14 00:13:35,258,13,Monday motivation 💪 Keep pushing! #gym #fitness #goals,27,6,0,0,2,750,640,139.52,102.34,104.19,31.37,110
+SYN00413,2025-04-14 06:10:58,99,4,Throwback to an amazing trip ✈️ #travel #wanderlust,103,7,2,0,3,640,750,162.3,157.19,172.44,156.94,32
+SYN00414,2025-04-14 12:59:47,1048,51,Happy birthday to my best friend 🎂❤️ #friends #celebration,159,3,1,1,3,1080,750,143.45,199.75,117.87,123.3,469
+SYN00415,2025-04-14 18:09:06,1420,113,Happy birthday to my best friend 🎂❤️ #friends #celebration,255,5,3,0,2,750,1350,108.96,131.29,110.59,203.7,576
+SYN00416,2025-04-15 00:20:15,609,39,New product launch 🎉🚀 Check link in bio! #marketing #launch,298,5,1,0,3,1200,1350,120.43,92.55,106.14,84.87,272
+SYN00417,2025-04-15 06:52:00,257,23,Just finished reading this incredible book 📚 #reading #knowledge,218,4,7,0,1,1080,640,88.21,141.43,138.78,150.42,28
+SYN00418,2025-04-15 12:59:43,173,9,Loving this beautiful sunset! #nature #photography #mood,135,5,2,1,1,1080,1350,90.52,153.6,106.98,96.38,34
+SYN00419,2025-04-15 18:00:16,173,11,Behind the scenes of our latest shoot 📸 #bts #creative,244,2,0,0,3,1080,1080,155.38,125.31,103.05,167.66,24
+SYN00420,2025-04-16 00:54:03,6828,456,Happy birthday to my best friend 🎂❤️ #friends #celebration,131,6,3,0,1,750,1080,173.32,122.85,138.2,214.01,1890
+SYN00421,2025-04-16 06:20:43,1243,79,Behind the scenes of our latest shoot 📸 #bts #creative,147,2,5,1,1,640,1080,108.56,128.54,118.26,119.59,567
+SYN00422,2025-04-16 12:36:45,147,11,Loving this beautiful sunset! #nature #photography #mood,124,3,1,1,1,1080,1080,131.44,121.74,79.67,58.75,42
+SYN00423,2025-04-16 18:42:04,492,15,Throwback to an amazing trip ✈️ #travel #wanderlust,171,3,1,0,1,640,640,151.62,131.91,116.12,173.62,216
+SYN00424,2025-04-17 00:17:49,261,15,Throwback to an amazing trip ✈️ #travel #wanderlust,210,5,1,1,2,640,640,80.08,193.1,163.81,135.45,60
+SYN00425,2025-04-17 06:57:24,813,16,Behind the scenes of our latest shoot 📸 #bts #creative,243,0,2,1,1,1080,640,98.54,38.67,141.79,127.01,192
+SYN00426,2025-04-17 12:42:45,774,35,New product launch 🎉🚀 Check link in bio! #marketing #launch,37,9,1,0,3,640,1350,189.81,110.46,168.13,181.25,355
+SYN00427,2025-04-17 18:35:46,1481,80,Behind the scenes of our latest shoot 📸 #bts #creative,20,4,4,1,3,750,640,101.27,82.71,89.4,58.81,400
+SYN00428,2025-04-18 00:29:28,145,10,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,215,2,2,0,1,750,750,119.14,167.23,152.46,77.77,60
+SYN00429,2025-04-18 06:17:40,457,44,Monday motivation 💪 Keep pushing! #gym #fitness #goals,176,5,3,0,1,1200,750,111.91,114.36,92.3,136.74,89
+SYN00430,2025-04-18 12:38:47,49,3,Exciting news coming soon... Stay tuned! #teaser #announcement,256,3,2,0,2,640,750,70.16,142.39,71.87,76.77,23
+SYN00431,2025-04-18 18:57:00,89,7,New product launch 🎉🚀 Check link in bio! #marketing #launch,56,2,0,0,2,640,1350,132.48,177.09,86.89,95.78,29
+SYN00432,2025-04-19 00:42:24,1166,65,Monday motivation 💪 Keep pushing! #gym #fitness #goals,255,5,1,0,1,1200,1350,129.24,76.76,119.6,167.36,471
+SYN00433,2025-04-19 06:05:01,129,9,Happy birthday to my best friend 🎂❤️ #friends #celebration,136,5,5,1,1,750,640,135.43,98.9,150.98,129.48,18
+SYN00434,2025-04-19 12:03:00,147,2,Loving this beautiful sunset! #nature #photography #mood,156,3,4,0,1,1200,1080,127.46,172.96,125.86,56.95,44
+SYN00435,2025-04-19 18:10:06,399,13,Throwback to an amazing trip ✈️ #travel #wanderlust,127,4,1,0,1,1200,750,116.2,75.16,109.64,128.36,184
+SYN00436,2025-04-20 00:52:50,929,40,Loving this beautiful sunset! #nature #photography #mood,161,2,3,0,1,1200,1350,114.48,100.25,78.87,165.76,419
+SYN00437,2025-04-20 06:11:39,113,6,New product launch 🎉🚀 Check link in bio! #marketing #launch,81,9,2,1,2,640,750,114.99,55.99,139.69,117.72,13
+SYN00438,2025-04-20 12:16:32,6,0,Weekend vibes 🌊☀️ #beach #relax #summer,146,13,3,0,2,640,640,100.34,174.53,148.73,149.23,1
+SYN00439,2025-04-20 18:18:59,142,3,Behind the scenes of our latest shoot 📸 #bts #creative,184,4,1,0,2,640,1350,104.99,96.75,125.44,86.73,39
+SYN00440,2025-04-21 00:03:10,1714,60,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,298,3,1,0,1,640,1080,100.84,134.05,78.17,121.69,290
+SYN00441,2025-04-21 06:38:20,609,59,Monday motivation 💪 Keep pushing! #gym #fitness #goals,28,9,1,1,2,1080,1080,147.2,147.04,143.3,39.05,239
+SYN00442,2025-04-21 12:16:20,1976,79,Monday motivation 💪 Keep pushing! #gym #fitness #goals,204,2,1,0,1,1200,1350,139.18,87.87,157.95,138.34,343
+SYN00443,2025-04-21 18:49:35,104,6,Just finished reading this incredible book 📚 #reading #knowledge,184,4,2,1,1,1200,1080,130.81,43.84,168.66,126.21,25
+SYN00444,2025-04-22 00:33:26,56,2,Throwback to an amazing trip ✈️ #travel #wanderlust,150,7,2,0,2,640,640,188.27,111.22,99.68,51.94,20
+SYN00445,2025-04-22 06:19:44,703,46,Monday motivation 💪 Keep pushing! #gym #fitness #goals,255,3,0,0,2,750,1080,102.23,110.57,130.27,178.44,206
+SYN00446,2025-04-22 12:55:27,538,19,New product launch 🎉🚀 Check link in bio! #marketing #launch,102,4,1,0,1,1080,750,163.56,117.58,96.29,135.7,213
+SYN00447,2025-04-22 18:56:34,582,17,Exciting news coming soon... Stay tuned! #teaser #announcement,248,7,0,1,2,1080,750,122.2,117.8,82.72,78.83,282
+SYN00448,2025-04-23 00:02:07,1236,70,Weekend vibes 🌊☀️ #beach #relax #summer,214,3,2,0,3,750,750,134.71,100.05,170.41,139.53,181
+SYN00449,2025-04-23 06:34:25,669,7,Monday motivation 💪 Keep pushing! #gym #fitness #goals,57,8,0,0,1,640,1350,150.13,98.5,134.76,65.7,257
+SYN00450,2025-04-23 12:30:16,656,7,Exciting news coming soon... Stay tuned! #teaser #announcement,254,6,3,0,2,1080,1350,115.67,131.91,160.25,71.92,126
+SYN00451,2025-04-23 18:29:18,951,28,Monday motivation 💪 Keep pushing! #gym #fitness #goals,137,6,2,0,3,1080,1350,98.3,87.05,72.13,65.93,253
+SYN00452,2025-04-24 00:43:33,737,10,New product launch 🎉🚀 Check link in bio! #marketing #launch,291,8,2,0,2,1200,1350,103.25,116.19,125.09,64.64,83
+SYN00453,2025-04-24 06:09:29,1129,22,Exciting news coming soon... Stay tuned! #teaser #announcement,26,3,4,1,1,1200,1350,66.81,97.48,132.79,129.69,174
+SYN00454,2025-04-24 12:22:26,1353,55,Happy birthday to my best friend 🎂❤️ #friends #celebration,80,6,2,0,1,640,640,148.2,131.82,85.87,114.25,308
+SYN00455,2025-04-24 18:31:35,2535,208,Monday motivation 💪 Keep pushing! #gym #fitness #goals,278,5,1,0,1,640,1350,147.48,164.34,167.07,143.67,600
+SYN00456,2025-04-25 00:45:33,185,11,Happy birthday to my best friend 🎂❤️ #friends #celebration,291,8,0,0,1,1200,1080,177.51,165.98,106.41,0.0,85
+SYN00457,2025-04-25 06:10:25,718,40,Just finished reading this incredible book 📚 #reading #knowledge,16,10,1,0,2,1200,640,142.45,171.57,130.88,92.38,285
+SYN00458,2025-04-25 12:55:59,259,9,Throwback to an amazing trip ✈️ #travel #wanderlust,112,2,1,0,1,1200,1350,149.66,106.64,95.74,93.02,127
+SYN00459,2025-04-25 18:48:21,148,14,New product launch 🎉🚀 Check link in bio! #marketing #launch,202,4,2,0,3,750,1080,127.55,110.0,73.2,112.37,50
+SYN00460,2025-04-26 00:28:06,176,8,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,250,6,1,1,1,1080,640,143.95,69.24,146.96,111.2,35
+SYN00461,2025-04-26 06:50:09,731,13,New product launch 🎉🚀 Check link in bio! #marketing #launch,71,4,4,0,2,640,750,162.69,106.3,128.27,120.26,169
+SYN00462,2025-04-26 12:02:34,666,44,Behind the scenes of our latest shoot 📸 #bts #creative,26,6,1,0,1,640,640,135.44,107.73,123.3,114.0,152
+SYN00463,2025-04-26 18:42:17,652,13,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,180,4,2,0,1,750,1350,114.36,95.31,105.26,89.35,150
+SYN00464,2025-04-27 00:23:29,308,13,Behind the scenes of our latest shoot 📸 #bts #creative,34,7,0,0,2,1200,640,123.39,95.13,127.31,92.02,114
+SYN00465,2025-04-27 06:13:04,405,23,Exciting news coming soon... Stay tuned! #teaser #announcement,260,5,1,1,1,1080,640,152.56,52.09,159.32,107.62,126
+SYN00466,2025-04-27 12:52:55,1076,95,Just finished reading this incredible book 📚 #reading #knowledge,262,1,2,1,1,1200,750,115.26,66.32,91.07,132.71,273
+SYN00467,2025-04-27 18:57:44,68,4,Exciting news coming soon... Stay tuned! #teaser #announcement,216,4,2,0,1,640,640,156.67,121.78,134.61,113.83,11
+SYN00468,2025-04-28 00:04:05,416,30,Monday motivation 💪 Keep pushing! #gym #fitness #goals,38,12,5,0,1,750,640,187.26,123.28,122.09,74.67,45
+SYN00469,2025-04-28 06:54:07,449,45,Throwback to an amazing trip ✈️ #travel #wanderlust,126,10,3,0,2,1080,750,157.04,139.32,108.55,72.28,84
+SYN00470,2025-04-28 12:51:50,996,22,New product launch 🎉🚀 Check link in bio! #marketing #launch,291,4,0,0,3,1080,1350,152.41,109.64,57.41,132.95,142
+SYN00471,2025-04-28 18:25:00,80,3,Loving this beautiful sunset! #nature #photography #mood,153,3,1,0,1,1080,1080,140.43,120.47,114.58,144.08,33
+SYN00472,2025-04-29 00:28:25,2426,110,New product launch 🎉🚀 Check link in bio! #marketing #launch,34,6,0,1,1,1080,640,106.69,170.02,138.54,158.2,352
+SYN00473,2025-04-29 06:46:46,521,25,New product launch 🎉🚀 Check link in bio! #marketing #launch,165,6,2,0,2,750,750,103.97,117.88,126.34,87.91,203
+SYN00474,2025-04-29 12:08:57,556,26,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,82,5,2,0,3,640,640,103.67,94.72,64.65,25.5,141
+SYN00475,2025-04-29 18:31:30,249,23,Weekend vibes 🌊☀️ #beach #relax #summer,129,2,5,0,3,1080,1350,146.64,72.36,158.65,127.17,32
+SYN00476,2025-04-30 00:30:41,769,57,Loving this beautiful sunset! #nature #photography #mood,102,9,2,0,2,1080,1350,118.32,151.9,172.68,77.8,327
+SYN00477,2025-04-30 06:15:20,427,28,Monday motivation 💪 Keep pushing! #gym #fitness #goals,95,6,2,0,1,640,750,129.13,51.87,111.17,105.35,142
+SYN00478,2025-04-30 12:40:55,1721,65,Behind the scenes of our latest shoot 📸 #bts #creative,127,4,3,0,1,1200,1080,142.56,86.46,195.89,116.67,334
+SYN00479,2025-04-30 18:08:44,72,6,Happy birthday to my best friend 🎂❤️ #friends #celebration,242,6,5,1,1,1080,1080,104.79,136.74,85.97,134.91,33
+SYN00480,2025-05-01 00:47:55,498,48,Behind the scenes of our latest shoot 📸 #bts #creative,208,8,5,0,1,1080,640,114.94,43.74,70.48,150.19,59
+SYN00481,2025-05-01 06:25:29,659,55,Throwback to an amazing trip ✈️ #travel #wanderlust,215,2,2,0,2,1200,750,139.69,95.43,79.48,162.63,119
+SYN00482,2025-05-01 12:49:10,323,3,Just finished reading this incredible book 📚 #reading #knowledge,156,2,1,0,2,640,1080,121.27,125.17,123.58,169.37,129
+SYN00483,2025-05-01 18:00:35,248,17,Throwback to an amazing trip ✈️ #travel #wanderlust,280,6,0,1,2,640,1350,124.08,104.67,52.76,114.68,95
+SYN00484,2025-05-02 00:11:24,261,4,Just finished reading this incredible book 📚 #reading #knowledge,148,6,1,1,1,1080,1080,99.02,80.69,104.12,34.01,56
+SYN00485,2025-05-02 06:00:19,497,16,New product launch 🎉🚀 Check link in bio! #marketing #launch,190,4,1,1,2,640,750,124.48,96.26,217.71,82.57,62
+SYN00486,2025-05-02 12:39:28,46,1,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,39,9,1,1,1,1200,1350,179.57,152.68,62.37,173.37,20
+SYN00487,2025-05-02 18:42:39,1284,83,Monday motivation 💪 Keep pushing! #gym #fitness #goals,66,3,2,0,1,750,640,116.61,193.26,95.85,116.69,290
+SYN00488,2025-05-03 00:06:39,227,16,Weekend vibes 🌊☀️ #beach #relax #summer,241,5,2,1,1,1200,1350,95.59,125.58,78.74,208.03,40
+SYN00489,2025-05-03 06:45:01,470,10,Throwback to an amazing trip ✈️ #travel #wanderlust,155,8,1,1,3,1200,1080,158.74,40.47,105.03,92.95,144
+SYN00490,2025-05-03 12:16:11,627,28,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,57,5,1,0,1,750,1080,145.7,142.72,102.81,214.08,291
+SYN00491,2025-05-03 18:31:46,215,11,Behind the scenes of our latest shoot 📸 #bts #creative,203,5,1,0,2,1200,1080,136.38,104.14,91.57,109.93,25
+SYN00492,2025-05-04 00:41:58,345,15,Weekend vibes 🌊☀️ #beach #relax #summer,233,7,2,0,1,1080,640,90.44,76.18,109.53,91.11,140
+SYN00493,2025-05-04 06:19:26,35,1,Exciting news coming soon... Stay tuned! #teaser #announcement,145,4,2,0,1,1080,1080,94.7,87.99,137.16,77.98,12
+SYN00494,2025-05-04 12:18:35,971,46,New product launch 🎉🚀 Check link in bio! #marketing #launch,31,6,1,0,3,640,750,83.88,89.69,163.49,139.69,262
+SYN00495,2025-05-04 18:57:05,1475,114,Loving this beautiful sunset! #nature #photography #mood,15,5,3,0,1,640,640,142.95,63.57,105.05,46.41,587
+SYN00496,2025-05-05 00:13:53,52,1,Loving this beautiful sunset! #nature #photography #mood,213,6,2,0,1,1200,1350,160.6,117.48,115.2,85.26,25
+SYN00497,2025-05-05 06:30:23,248,4,Happy birthday to my best friend 🎂❤️ #friends #celebration,248,5,1,1,1,1080,1080,143.96,193.13,131.21,107.63,48
+SYN00498,2025-05-05 12:46:14,92,4,New product launch 🎉🚀 Check link in bio! #marketing #launch,194,5,1,0,3,1080,750,188.5,76.03,71.75,8.4,14
+SYN00499,2025-05-05 18:33:02,326,31,Happy birthday to my best friend 🎂❤️ #friends #celebration,229,4,1,1,1,750,750,116.74,191.89,109.66,105.62,152
+SYN00500,2025-05-06 00:14:13,879,62,Loving this beautiful sunset! #nature #photography #mood,125,4,3,0,1,640,640,120.29,128.32,97.31,187.42,323
+SYN00501,2025-05-06 06:00:50,1319,94,Monday motivation 💪 Keep pushing! #gym #fitness #goals,58,5,1,0,1,1080,750,133.2,116.28,148.32,129.44,363
+SYN00502,2025-05-06 12:09:34,1550,66,Behind the scenes of our latest shoot 📸 #bts #creative,182,3,5,0,1,1200,640,123.12,107.12,176.31,80.39,510
+SYN00503,2025-05-06 18:54:21,1944,123,Monday motivation 💪 Keep pushing! #gym #fitness #goals,91,5,1,0,1,1080,640,144.96,87.75,87.8,88.5,774
+SYN00504,2025-05-07 00:19:08,309,3,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,54,7,3,0,2,640,640,110.81,131.67,159.8,125.17,126
+SYN00505,2025-05-07 06:36:37,102,7,Behind the scenes of our latest shoot 📸 #bts #creative,29,3,5,0,2,1200,1350,88.16,140.88,63.96,87.02,48
+SYN00506,2025-05-07 12:39:21,352,32,Loving this beautiful sunset! #nature #photography #mood,230,0,1,0,1,640,1350,76.32,22.99,122.02,131.09,95
+SYN00507,2025-05-07 18:43:37,863,56,Happy birthday to my best friend 🎂❤️ #friends #celebration,132,5,0,0,2,1080,750,144.42,221.72,124.1,85.75,188
+SYN00508,2025-05-08 00:56:53,93,8,New product launch 🎉🚀 Check link in bio! #marketing #launch,243,4,3,0,3,1080,1350,114.22,47.56,63.06,63.91,33
+SYN00509,2025-05-08 06:39:12,2958,222,New product launch 🎉🚀 Check link in bio! #marketing #launch,230,1,2,0,3,1080,640,94.91,99.11,86.01,163.14,788
+SYN00510,2025-05-08 12:28:35,1185,25,Just finished reading this incredible book 📚 #reading #knowledge,12,5,0,0,1,640,640,111.43,17.67,82.6,141.91,400
+SYN00511,2025-05-08 18:11:21,315,29,Weekend vibes 🌊☀️ #beach #relax #summer,191,5,0,0,1,1200,1350,188.58,109.28,69.1,25.02,84
+SYN00512,2025-05-09 00:13:57,172,3,Exciting news coming soon... Stay tuned! #teaser #announcement,215,3,2,0,3,1080,750,96.67,101.54,21.68,94.84,28
+SYN00513,2025-05-09 06:17:57,181,11,Loving this beautiful sunset! #nature #photography #mood,49,1,1,0,1,1080,640,151.82,99.53,107.75,156.93,52
+SYN00514,2025-05-09 12:50:50,441,10,Loving this beautiful sunset! #nature #photography #mood,68,5,2,0,1,1080,1350,142.63,132.17,111.96,102.52,166
+SYN00515,2025-05-09 18:41:31,306,3,Happy birthday to my best friend 🎂❤️ #friends #celebration,71,11,2,0,3,750,1080,170.24,110.25,111.69,83.88,128
+SYN00516,2025-05-10 00:44:20,1262,61,Just finished reading this incredible book 📚 #reading #knowledge,141,5,2,0,1,750,750,126.31,141.54,141.8,98.64,375
+SYN00517,2025-05-10 06:50:40,267,10,Throwback to an amazing trip ✈️ #travel #wanderlust,69,5,3,0,1,1200,750,83.19,70.51,47.18,114.99,44
+SYN00518,2025-05-10 12:38:31,740,40,Weekend vibes 🌊☀️ #beach #relax #summer,131,7,2,0,1,640,750,159.78,123.1,101.66,101.92,197
+SYN00519,2025-05-10 18:52:04,390,24,Monday motivation 💪 Keep pushing! #gym #fitness #goals,116,4,1,0,2,1080,1080,122.51,94.73,204.6,106.28,162
+SYN00520,2025-05-11 00:26:35,558,8,Monday motivation 💪 Keep pushing! #gym #fitness #goals,105,1,2,0,1,1080,640,168.23,105.19,146.04,103.25,148
+SYN00521,2025-05-11 06:50:51,306,6,Throwback to an amazing trip ✈️ #travel #wanderlust,244,5,2,1,3,640,750,154.48,130.81,146.24,66.19,116
+SYN00522,2025-05-11 12:00:04,943,57,Just finished reading this incredible book 📚 #reading #knowledge,71,7,2,1,2,640,1350,159.88,99.83,79.42,63.87,286
+SYN00523,2025-05-11 18:18:46,960,39,Weekend vibes 🌊☀️ #beach #relax #summer,265,3,4,0,1,1200,750,201.05,115.79,108.14,60.95,189
+SYN00524,2025-05-12 00:20:19,701,53,Loving this beautiful sunset! #nature #photography #mood,58,3,4,1,1,640,1350,138.46,73.83,34.5,114.12,293
+SYN00525,2025-05-12 06:12:53,836,57,New product launch 🎉🚀 Check link in bio! #marketing #launch,168,9,0,0,1,1080,750,173.29,163.82,135.49,136.22,112
+SYN00526,2025-05-12 12:14:36,130,11,Loving this beautiful sunset! #nature #photography #mood,133,1,3,0,2,1200,1350,117.85,149.14,164.01,67.64,40
+SYN00527,2025-05-12 18:16:31,595,43,Monday motivation 💪 Keep pushing! #gym #fitness #goals,216,6,1,1,1,750,1350,146.22,124.0,64.26,42.49,109
+SYN00528,2025-05-13 00:48:51,1806,88,Behind the scenes of our latest shoot 📸 #bts #creative,57,6,3,1,3,1200,1350,114.93,110.29,74.44,70.79,229
+SYN00529,2025-05-13 06:57:01,728,51,Happy birthday to my best friend 🎂❤️ #friends #celebration,145,5,3,0,1,1200,1080,144.38,115.83,113.88,173.11,219
+SYN00530,2025-05-13 12:00:46,117,4,Happy birthday to my best friend 🎂❤️ #friends #celebration,210,4,2,0,1,1200,1080,141.24,162.96,120.37,95.91,35
+SYN00531,2025-05-13 18:48:34,380,14,Exciting news coming soon... Stay tuned! #teaser #announcement,259,7,2,0,1,640,1080,68.18,146.3,96.04,100.37,145
+SYN00532,2025-05-14 00:47:50,633,51,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,218,7,1,0,2,1080,640,111.65,163.63,86.46,74.1,252
+SYN00533,2025-05-14 06:49:43,163,8,Monday motivation 💪 Keep pushing! #gym #fitness #goals,220,6,2,0,1,640,1350,136.91,106.32,86.84,135.73,64
+SYN00534,2025-05-14 12:45:03,79,6,Just finished reading this incredible book 📚 #reading #knowledge,201,5,0,0,1,1080,640,62.28,139.34,113.28,104.45,21
+SYN00535,2025-05-14 18:04:28,276,23,Happy birthday to my best friend 🎂❤️ #friends #celebration,53,3,1,1,3,640,1080,127.12,167.55,135.51,77.3,97
+SYN00536,2025-05-15 00:06:09,166,14,Behind the scenes of our latest shoot 📸 #bts #creative,38,5,2,0,1,1200,1350,160.25,82.95,113.27,63.61,55
+SYN00537,2025-05-15 06:10:35,397,37,Loving this beautiful sunset! #nature #photography #mood,68,3,1,1,1,1080,640,169.01,80.44,109.93,127.0,107
+SYN00538,2025-05-15 12:18:49,60,3,Exciting news coming soon... Stay tuned! #teaser #announcement,80,1,2,0,2,640,1080,106.53,131.01,53.43,121.88,20
+SYN00539,2025-05-15 18:28:13,794,31,New product launch 🎉🚀 Check link in bio! #marketing #launch,101,2,2,0,2,1200,640,170.93,70.6,145.35,54.28,380
+SYN00540,2025-05-16 00:28:02,188,12,Monday motivation 💪 Keep pushing! #gym #fitness #goals,274,6,1,0,1,750,640,166.24,47.37,113.2,165.23,33
+SYN00541,2025-05-16 06:10:56,1333,58,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,229,4,0,0,1,640,1080,65.56,166.99,99.72,81.12,616
+SYN00542,2025-05-16 12:01:59,289,19,Just finished reading this incredible book 📚 #reading #knowledge,224,9,2,0,2,640,1350,133.47,173.96,123.93,9.89,35
+SYN00543,2025-05-16 18:13:50,391,29,Exciting news coming soon... Stay tuned! #teaser #announcement,286,4,3,0,1,750,750,136.79,72.8,85.47,178.79,87
+SYN00544,2025-05-17 00:30:10,328,24,New product launch 🎉🚀 Check link in bio! #marketing #launch,73,6,3,0,2,640,750,175.56,62.72,100.44,105.39,71
+SYN00545,2025-05-17 06:18:01,177,8,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,254,8,1,0,1,750,640,138.59,93.87,118.77,129.55,62
+SYN00546,2025-05-17 12:32:54,7838,196,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,71,5,2,0,1,1080,640,171.81,170.11,91.25,185.25,1195
+SYN00547,2025-05-17 18:22:49,223,11,Exciting news coming soon... Stay tuned! #teaser #announcement,179,3,3,0,1,750,640,106.58,103.57,57.4,64.88,101
+SYN00548,2025-05-18 00:12:20,1378,31,Loving this beautiful sunset! #nature #photography #mood,278,4,1,0,1,1200,1350,82.06,123.79,51.7,131.57,594
+SYN00549,2025-05-18 06:59:05,109,10,Just finished reading this incredible book 📚 #reading #knowledge,276,3,2,0,2,750,640,110.56,133.0,130.6,162.89,39
+SYN00550,2025-05-18 12:01:56,631,26,Throwback to an amazing trip ✈️ #travel #wanderlust,63,6,1,0,1,1080,640,177.31,126.95,113.91,67.95,179
+SYN00551,2025-05-18 18:30:53,717,17,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,25,6,4,1,1,750,640,157.78,179.76,112.67,175.73,339
+SYN00552,2025-05-19 00:47:18,392,5,Happy birthday to my best friend 🎂❤️ #friends #celebration,17,9,2,0,3,750,1080,199.67,91.2,74.34,46.59,169
+SYN00553,2025-05-19 06:19:10,203,14,Throwback to an amazing trip ✈️ #travel #wanderlust,113,5,5,0,1,1080,750,86.7,115.91,114.28,105.71,61
+SYN00554,2025-05-19 12:57:44,294,20,Behind the scenes of our latest shoot 📸 #bts #creative,68,5,2,0,2,640,750,161.24,129.3,100.98,61.61,112
+SYN00555,2025-05-19 18:32:11,249,10,Exciting news coming soon... Stay tuned! #teaser #announcement,49,3,4,0,3,640,1080,152.65,118.04,94.0,141.31,81
+SYN00556,2025-05-20 00:16:52,7204,119,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,246,8,3,0,3,1200,1350,121.44,71.24,112.37,66.56,2415
+SYN00557,2025-05-20 06:27:44,393,18,Happy birthday to my best friend 🎂❤️ #friends #celebration,103,6,0,0,3,1200,1350,153.28,61.1,125.38,82.22,91
+SYN00558,2025-05-20 12:18:01,757,29,Behind the scenes of our latest shoot 📸 #bts #creative,231,5,3,1,1,750,1350,134.2,60.26,176.25,70.45,216
+SYN00559,2025-05-20 18:10:33,3422,243,Throwback to an amazing trip ✈️ #travel #wanderlust,213,1,1,0,3,640,1080,143.81,149.05,134.79,55.91,449
+SYN00560,2025-05-21 00:08:32,141,9,New product launch 🎉🚀 Check link in bio! #marketing #launch,147,3,3,0,2,640,750,150.42,87.18,145.01,75.49,34
+SYN00561,2025-05-21 06:47:29,422,18,Monday motivation 💪 Keep pushing! #gym #fitness #goals,216,2,2,0,2,750,750,159.4,138.77,153.66,107.96,160
+SYN00562,2025-05-21 12:18:39,292,9,Throwback to an amazing trip ✈️ #travel #wanderlust,90,7,1,0,1,1080,640,132.6,123.47,88.26,105.49,141
+SYN00563,2025-05-21 18:19:01,364,36,Monday motivation 💪 Keep pushing! #gym #fitness #goals,227,2,0,0,3,640,750,183.32,81.01,103.77,100.26,177
+SYN00564,2025-05-22 00:09:19,325,17,Happy birthday to my best friend 🎂❤️ #friends #celebration,11,2,1,1,2,1200,1350,123.53,82.0,83.33,80.01,105
+SYN00565,2025-05-22 06:08:07,168,12,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,187,8,1,1,2,750,1350,186.51,125.36,91.14,93.98,58
+SYN00566,2025-05-22 12:55:08,510,12,Monday motivation 💪 Keep pushing! #gym #fitness #goals,288,3,4,1,1,1080,640,96.16,123.11,100.01,38.65,89
+SYN00567,2025-05-22 18:14:56,113,6,Exciting news coming soon... Stay tuned! #teaser #announcement,155,6,1,0,1,1200,640,100.45,139.68,90.3,78.55,43
+SYN00568,2025-05-23 00:55:43,1322,16,Happy birthday to my best friend 🎂❤️ #friends #celebration,233,6,2,1,3,640,750,102.2,101.7,122.84,100.02,170
+SYN00569,2025-05-23 06:20:12,852,47,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,71,2,3,0,1,1080,640,158.71,86.13,130.15,123.25,182
+SYN00570,2025-05-23 12:11:43,223,22,Happy birthday to my best friend 🎂❤️ #friends #celebration,248,5,3,0,1,1200,640,105.84,124.39,69.29,117.75,82
+SYN00571,2025-05-23 18:24:30,237,11,Throwback to an amazing trip ✈️ #travel #wanderlust,204,2,1,1,2,750,1080,174.7,176.8,104.08,54.74,53
+SYN00572,2025-05-24 00:09:40,562,8,Happy birthday to my best friend 🎂❤️ #friends #celebration,175,2,2,0,1,1080,750,114.21,44.93,104.46,129.25,67
+SYN00573,2025-05-24 06:47:17,155,2,Throwback to an amazing trip ✈️ #travel #wanderlust,231,5,4,0,1,1080,1350,141.98,88.04,63.47,115.5,67
+SYN00574,2025-05-24 12:48:28,3549,159,Exciting news coming soon... Stay tuned! #teaser #announcement,70,4,5,0,1,750,1080,149.2,143.62,88.18,174.81,795
+SYN00575,2025-05-24 18:38:14,620,15,Just finished reading this incredible book 📚 #reading #knowledge,138,3,1,0,1,640,1350,99.53,128.66,145.57,42.75,78
+SYN00576,2025-05-25 00:52:27,647,8,Exciting news coming soon... Stay tuned! #teaser #announcement,182,5,2,0,1,640,640,88.28,144.2,145.12,103.86,84
+SYN00577,2025-05-25 06:02:33,914,71,Behind the scenes of our latest shoot 📸 #bts #creative,165,8,3,1,1,1080,640,138.49,102.81,57.98,156.41,183
+SYN00578,2025-05-25 12:27:59,201,10,Throwback to an amazing trip ✈️ #travel #wanderlust,119,7,2,0,1,1080,1350,121.68,55.52,131.52,96.66,34
+SYN00579,2025-05-25 18:58:26,1490,54,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,278,5,2,0,2,1080,1080,144.95,186.86,63.54,68.89,610
+SYN00580,2025-05-26 00:16:36,463,42,Weekend vibes 🌊☀️ #beach #relax #summer,287,6,3,0,3,1200,1080,89.63,163.35,100.95,73.28,106
+SYN00581,2025-05-26 06:52:37,1262,26,Just finished reading this incredible book 📚 #reading #knowledge,83,3,2,1,1,1080,1080,119.3,119.03,111.59,145.32,532
+SYN00582,2025-05-26 12:45:44,318,31,Exciting news coming soon... Stay tuned! #teaser #announcement,216,5,0,0,1,640,640,124.54,86.33,141.35,40.34,54
+SYN00583,2025-05-26 18:55:56,1960,75,Weekend vibes 🌊☀️ #beach #relax #summer,288,8,4,0,1,750,750,56.88,100.38,108.89,95.0,582
+SYN00584,2025-05-27 00:20:43,653,59,New product launch 🎉🚀 Check link in bio! #marketing #launch,213,5,1,0,2,750,640,159.86,129.16,79.51,70.58,245
+SYN00585,2025-05-27 06:18:12,5536,356,Weekend vibes 🌊☀️ #beach #relax #summer,170,6,0,0,3,750,1350,107.28,109.93,73.56,73.96,1997
+SYN00586,2025-05-27 12:51:58,259,22,Behind the scenes of our latest shoot 📸 #bts #creative,37,5,3,0,1,1080,1080,174.97,119.42,120.88,129.87,88
+SYN00587,2025-05-27 18:16:48,516,51,Behind the scenes of our latest shoot 📸 #bts #creative,266,5,3,0,1,1080,750,109.22,184.41,92.82,92.21,242
+SYN00588,2025-05-28 00:35:41,117,4,Exciting news coming soon... Stay tuned! #teaser #announcement,174,7,2,1,2,750,1080,114.36,156.95,100.7,120.49,22
+SYN00589,2025-05-28 06:29:33,214,21,Weekend vibes 🌊☀️ #beach #relax #summer,72,5,3,1,2,1200,640,92.74,73.17,148.97,54.11,64
+SYN00590,2025-05-28 12:15:57,848,38,Monday motivation 💪 Keep pushing! #gym #fitness #goals,31,4,1,0,1,1200,750,164.4,123.08,130.22,147.35,385
+SYN00591,2025-05-28 18:50:59,1564,70,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,79,7,1,0,2,1200,750,143.62,99.19,170.54,119.57,205
+SYN00592,2025-05-29 00:07:32,14158,575,New product launch 🎉🚀 Check link in bio! #marketing #launch,105,6,2,1,2,1200,640,172.0,131.92,79.36,165.71,1732
+SYN00593,2025-05-29 06:20:27,359,21,Throwback to an amazing trip ✈️ #travel #wanderlust,172,9,3,0,3,640,1080,123.78,117.47,90.18,91.69,69
+SYN00594,2025-05-29 12:49:19,132,3,Loving this beautiful sunset! #nature #photography #mood,88,4,4,0,1,750,1080,128.75,238.71,121.43,130.23,47
+SYN00595,2025-05-29 18:37:45,996,60,Monday motivation 💪 Keep pushing! #gym #fitness #goals,14,1,2,0,3,640,1080,79.54,137.17,178.66,145.25,203
+SYN00596,2025-05-30 00:42:01,104,6,New product launch 🎉🚀 Check link in bio! #marketing #launch,129,8,4,0,1,1080,640,111.28,114.63,87.18,129.35,18
+SYN00597,2025-05-30 06:41:19,794,62,New product launch 🎉🚀 Check link in bio! #marketing #launch,187,5,1,0,2,1200,1350,135.11,193.72,116.34,186.4,225
+SYN00598,2025-05-30 12:39:48,221,19,Loving this beautiful sunset! #nature #photography #mood,185,6,0,0,1,1200,1350,141.62,128.22,161.24,35.16,76
+SYN00599,2025-05-30 18:09:10,520,26,Behind the scenes of our latest shoot 📸 #bts #creative,226,5,3,1,1,750,1080,184.72,59.25,116.75,117.86,104
+SYN00600,2025-05-31 00:27:15,1494,56,New product launch 🎉🚀 Check link in bio! #marketing #launch,65,6,6,0,2,1200,750,74.47,115.02,150.7,91.74,329
+SYN00601,2025-05-31 06:21:52,353,12,Monday motivation 💪 Keep pushing! #gym #fitness #goals,196,8,3,0,1,750,1350,136.88,144.55,183.51,88.5,122
+SYN00602,2025-05-31 12:55:25,1236,34,Exciting news coming soon... Stay tuned! #teaser #announcement,241,2,3,0,1,1080,1080,118.71,139.38,125.33,177.21,591
+SYN00603,2025-05-31 18:29:17,1150,17,Happy birthday to my best friend 🎂❤️ #friends #celebration,264,4,3,0,1,1200,1350,132.27,160.21,131.05,82.09,425
+SYN00604,2025-06-01 00:05:56,43,2,Happy birthday to my best friend 🎂❤️ #friends #celebration,113,1,4,0,1,1200,1080,133.08,126.15,141.0,148.38,18
+SYN00605,2025-06-01 06:34:30,137,5,Happy birthday to my best friend 🎂❤️ #friends #celebration,86,6,2,0,1,640,1350,124.26,123.32,83.35,62.57,34
+SYN00606,2025-06-01 12:29:45,62,6,Monday motivation 💪 Keep pushing! #gym #fitness #goals,239,8,1,0,3,750,1350,96.01,63.9,63.15,155.88,13
+SYN00607,2025-06-01 18:42:49,4456,268,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,267,7,5,0,1,750,750,90.44,181.14,120.55,108.99,1255
+SYN00608,2025-06-02 00:29:41,356,15,Throwback to an amazing trip ✈️ #travel #wanderlust,273,6,3,0,1,1200,750,122.05,107.78,93.12,97.28,151
+SYN00609,2025-06-02 06:52:51,3419,213,Loving this beautiful sunset! #nature #photography #mood,191,4,3,1,1,640,1350,87.38,80.82,151.85,40.85,966
+SYN00610,2025-06-02 12:47:29,57,1,Just finished reading this incredible book 📚 #reading #knowledge,265,3,0,0,1,1200,1080,126.61,225.12,126.0,97.37,25
+SYN00611,2025-06-02 18:54:11,203,10,Behind the scenes of our latest shoot 📸 #bts #creative,47,6,0,1,1,750,750,122.4,187.2,151.25,79.1,101
+SYN00612,2025-06-03 00:54:54,1054,70,Happy birthday to my best friend 🎂❤️ #friends #celebration,185,6,2,0,1,750,640,56.5,102.09,72.94,188.64,136
+SYN00613,2025-06-03 06:46:49,500,27,Weekend vibes 🌊☀️ #beach #relax #summer,36,3,2,0,1,1200,750,188.01,44.77,150.05,112.32,59
+SYN00614,2025-06-03 12:41:29,765,35,Behind the scenes of our latest shoot 📸 #bts #creative,285,1,2,0,1,1080,1350,132.32,91.26,34.54,83.16,122
+SYN00615,2025-06-03 18:27:11,90,9,Monday motivation 💪 Keep pushing! #gym #fitness #goals,149,8,0,1,2,1200,1350,56.88,183.17,75.81,81.25,23
+SYN00616,2025-06-04 00:46:56,2105,188,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,296,2,0,0,2,640,640,137.41,127.07,137.13,48.8,321
+SYN00617,2025-06-04 06:16:55,1025,68,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,100,5,2,0,1,750,750,123.9,66.02,97.41,178.5,459
+SYN00618,2025-06-04 12:22:28,653,40,Happy birthday to my best friend 🎂❤️ #friends #celebration,70,4,0,0,1,750,1350,90.47,151.36,100.78,166.53,71
+SYN00619,2025-06-04 18:08:35,177,12,Weekend vibes 🌊☀️ #beach #relax #summer,172,6,0,0,3,1200,640,139.28,111.61,118.75,106.99,40
+SYN00620,2025-06-05 00:51:27,595,17,Just finished reading this incredible book 📚 #reading #knowledge,152,4,5,0,1,1080,640,101.74,94.05,164.77,208.07,103
+SYN00621,2025-06-05 06:47:19,284,13,Happy birthday to my best friend 🎂❤️ #friends #celebration,262,5,1,0,3,750,1080,135.79,97.09,47.74,109.41,134
+SYN00622,2025-06-05 12:05:35,56,1,Loving this beautiful sunset! #nature #photography #mood,278,5,2,1,1,1200,750,108.95,172.26,158.7,159.34,21
+SYN00623,2025-06-05 18:29:42,380,20,Behind the scenes of our latest shoot 📸 #bts #creative,196,6,1,0,1,1080,750,102.83,141.87,160.76,135.48,177
+SYN00624,2025-06-06 00:38:25,334,20,Exciting news coming soon... Stay tuned! #teaser #announcement,95,3,0,0,2,1200,750,129.53,60.56,97.35,84.15,163
+SYN00625,2025-06-06 06:08:16,1444,44,Behind the scenes of our latest shoot 📸 #bts #creative,175,5,0,0,3,1200,1350,81.34,134.69,90.68,118.21,432
+SYN00626,2025-06-06 12:14:55,28,3,Weekend vibes 🌊☀️ #beach #relax #summer,123,5,0,0,1,1200,640,127.52,124.3,110.87,126.77,5
+SYN00627,2025-06-06 18:36:47,535,49,Happy birthday to my best friend 🎂❤️ #friends #celebration,192,4,0,0,1,750,1080,149.72,103.18,89.93,51.31,95
+SYN00628,2025-06-07 00:59:06,101,8,Loving this beautiful sunset! #nature #photography #mood,216,4,2,0,1,1080,750,168.12,105.29,127.07,122.96,19
+SYN00629,2025-06-07 06:14:11,592,34,Weekend vibes 🌊☀️ #beach #relax #summer,265,4,4,0,3,640,1080,162.66,85.4,131.63,161.34,227
+SYN00630,2025-06-07 12:28:07,632,56,Throwback to an amazing trip ✈️ #travel #wanderlust,244,4,0,1,2,640,1080,170.6,93.5,60.61,78.88,73
+SYN00631,2025-06-07 18:32:11,364,8,Weekend vibes 🌊☀️ #beach #relax #summer,12,6,1,0,1,750,640,116.36,131.59,82.79,100.53,44
+SYN00632,2025-06-08 00:45:37,1063,86,Monday motivation 💪 Keep pushing! #gym #fitness #goals,217,6,3,0,1,750,750,99.26,108.9,73.52,60.07,365
+SYN00633,2025-06-08 06:40:27,90,2,Weekend vibes 🌊☀️ #beach #relax #summer,206,6,1,0,1,1200,1080,154.46,141.83,122.51,88.27,32
+SYN00634,2025-06-08 12:26:08,1524,124,Just finished reading this incredible book 📚 #reading #knowledge,134,7,2,0,1,1200,750,114.49,88.6,145.53,91.77,558
+SYN00635,2025-06-08 18:15:56,172,6,Happy birthday to my best friend 🎂❤️ #friends #celebration,147,5,1,1,1,1080,750,130.19,148.3,77.43,181.02,43
+SYN00636,2025-06-09 00:45:38,62,6,Monday motivation 💪 Keep pushing! #gym #fitness #goals,34,8,4,0,2,1200,750,152.41,172.58,145.28,95.73,26
+SYN00637,2025-06-09 06:58:18,291,28,Weekend vibes 🌊☀️ #beach #relax #summer,77,4,3,1,1,1080,1080,190.63,119.73,82.63,86.14,91
+SYN00638,2025-06-09 12:27:16,33,1,Monday motivation 💪 Keep pushing! #gym #fitness #goals,70,5,1,1,1,1200,640,145.86,140.83,140.15,105.77,5
+SYN00639,2025-06-09 18:21:31,547,28,Loving this beautiful sunset! #nature #photography #mood,38,1,2,0,2,1200,640,136.15,142.39,105.07,33.15,229
+SYN00640,2025-06-10 00:24:00,296,29,Exciting news coming soon... Stay tuned! #teaser #announcement,28,7,1,0,1,640,1080,96.37,99.92,99.54,3.86,142
+SYN00641,2025-06-10 06:19:51,1773,95,Monday motivation 💪 Keep pushing! #gym #fitness #goals,180,5,4,0,1,750,1350,165.08,142.53,154.99,47.8,220
+SYN00642,2025-06-10 12:17:46,879,77,Behind the scenes of our latest shoot 📸 #bts #creative,83,9,0,0,1,1080,750,142.26,29.26,177.57,124.58,225
+SYN00643,2025-06-10 18:04:44,76,5,Throwback to an amazing trip ✈️ #travel #wanderlust,70,5,5,1,1,640,750,119.59,13.34,47.04,109.88,22
+SYN00644,2025-06-11 00:40:44,148,6,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,162,8,2,0,2,1200,640,116.49,106.82,135.98,149.11,23
+SYN00645,2025-06-11 06:00:11,754,27,Throwback to an amazing trip ✈️ #travel #wanderlust,285,9,3,0,2,640,1080,117.79,145.34,121.21,41.58,337
+SYN00646,2025-06-11 12:27:10,1115,32,Weekend vibes 🌊☀️ #beach #relax #summer,57,5,3,0,1,1080,1080,131.32,116.6,138.03,100.82,238
+SYN00647,2025-06-11 18:56:13,1749,137,Exciting news coming soon... Stay tuned! #teaser #announcement,220,9,1,0,1,750,1350,86.23,149.83,64.65,38.37,723
+SYN00648,2025-06-12 00:55:24,1733,78,Throwback to an amazing trip ✈️ #travel #wanderlust,148,5,2,0,1,640,1350,166.54,71.93,77.05,122.03,638
+SYN00649,2025-06-12 06:42:26,362,20,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,119,6,0,0,1,1080,640,161.04,155.31,91.5,47.99,123
+SYN00650,2025-06-12 12:12:33,623,34,Just finished reading this incredible book 📚 #reading #knowledge,192,3,1,0,1,1200,1350,124.98,185.15,122.46,99.05,110
+SYN00651,2025-06-12 18:34:42,1917,119,Just finished reading this incredible book 📚 #reading #knowledge,37,5,0,0,1,640,1350,117.86,92.14,89.36,119.29,361
+SYN00652,2025-06-13 00:46:14,280,25,Exciting news coming soon... Stay tuned! #teaser #announcement,206,5,4,0,1,750,1080,129.3,150.84,103.69,92.4,33
+SYN00653,2025-06-13 06:48:16,636,62,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,200,8,4,0,1,1080,1080,134.4,120.91,144.07,8.21,125
+SYN00654,2025-06-13 12:01:29,273,13,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,60,7,3,1,2,750,1350,121.0,137.67,186.71,184.8,65
+SYN00655,2025-06-13 18:12:55,208,18,Loving this beautiful sunset! #nature #photography #mood,158,8,1,0,3,1200,640,159.97,185.07,141.57,87.62,90
+SYN00656,2025-06-14 00:44:12,428,34,New product launch 🎉🚀 Check link in bio! #marketing #launch,277,12,4,0,3,750,1350,87.28,133.09,145.08,37.57,106
+SYN00657,2025-06-14 06:50:17,177,11,Monday motivation 💪 Keep pushing! #gym #fitness #goals,59,2,1,0,1,1200,640,108.64,150.58,108.64,144.25,71
+SYN00658,2025-06-14 12:27:05,345,33,Exciting news coming soon... Stay tuned! #teaser #announcement,255,6,5,1,2,1200,1350,153.26,69.48,83.83,145.94,95
+SYN00659,2025-06-14 18:51:09,117,3,Happy birthday to my best friend 🎂❤️ #friends #celebration,122,4,0,1,2,640,1080,139.73,149.35,103.59,96.4,48
+SYN00660,2025-06-15 00:06:57,321,6,Loving this beautiful sunset! #nature #photography #mood,179,7,3,1,3,1200,1080,109.61,184.4,112.97,179.13,157
+SYN00661,2025-06-15 06:01:54,691,60,Just finished reading this incredible book 📚 #reading #knowledge,175,4,0,0,1,750,640,142.01,83.06,74.4,76.67,135
+SYN00662,2025-06-15 12:10:16,199,10,Loving this beautiful sunset! #nature #photography #mood,23,4,4,1,2,640,1350,106.21,107.08,143.53,117.9,89
+SYN00663,2025-06-15 18:54:27,408,35,Weekend vibes 🌊☀️ #beach #relax #summer,212,3,1,1,1,1200,1350,120.7,147.45,168.18,132.99,142
+SYN00664,2025-06-16 00:13:45,477,43,Monday motivation 💪 Keep pushing! #gym #fitness #goals,297,6,2,0,2,1080,640,161.31,137.91,119.28,178.13,204
+SYN00665,2025-06-16 06:59:32,694,11,Happy birthday to my best friend 🎂❤️ #friends #celebration,198,6,2,0,1,1080,1350,157.99,65.61,152.94,22.55,250
+SYN00666,2025-06-16 12:27:29,344,31,Exciting news coming soon... Stay tuned! #teaser #announcement,164,4,2,1,2,1200,750,138.65,126.6,157.3,213.13,93
+SYN00667,2025-06-16 18:25:16,1485,75,Weekend vibes 🌊☀️ #beach #relax #summer,64,7,1,0,3,640,1080,98.47,106.69,78.79,162.82,284
+SYN00668,2025-06-17 00:52:26,32,2,New product launch 🎉🚀 Check link in bio! #marketing #launch,191,6,2,0,1,640,1080,118.67,81.25,54.18,130.23,4
+SYN00669,2025-06-17 06:06:52,13702,910,Happy birthday to my best friend 🎂❤️ #friends #celebration,219,6,3,0,1,640,640,132.89,174.27,97.53,74.02,4305
+SYN00670,2025-06-17 12:57:27,142,13,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,84,6,1,0,1,750,1350,173.66,120.22,118.36,70.23,70
+SYN00671,2025-06-17 18:58:11,655,8,Happy birthday to my best friend 🎂❤️ #friends #celebration,286,2,2,0,1,1080,640,76.53,159.32,73.14,122.95,259
+SYN00672,2025-06-18 00:12:08,131,7,Loving this beautiful sunset! #nature #photography #mood,142,4,4,0,1,1200,750,103.84,73.06,164.78,132.22,30
+SYN00673,2025-06-18 06:55:48,874,63,Behind the scenes of our latest shoot 📸 #bts #creative,68,2,2,0,1,1200,1350,163.86,143.56,183.21,126.42,377
+SYN00674,2025-06-18 12:51:08,562,42,Weekend vibes 🌊☀️ #beach #relax #summer,191,4,1,1,3,1080,750,170.81,162.47,121.27,117.19,229
+SYN00675,2025-06-18 18:46:48,185,13,Loving this beautiful sunset! #nature #photography #mood,73,4,0,0,1,750,640,127.91,110.31,80.64,129.44,39
+SYN00676,2025-06-19 00:11:15,1462,32,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,269,3,2,0,2,640,1080,176.15,100.11,132.02,11.65,155
+SYN00677,2025-06-19 06:57:45,331,12,Just finished reading this incredible book 📚 #reading #knowledge,202,5,2,0,3,1080,750,108.0,67.83,80.53,98.03,49
+SYN00678,2025-06-19 12:31:32,778,33,Loving this beautiful sunset! #nature #photography #mood,152,6,2,0,3,1200,1350,84.72,85.28,155.01,47.75,351
+SYN00679,2025-06-19 18:41:44,134,11,Happy birthday to my best friend 🎂❤️ #friends #celebration,113,4,2,0,2,750,640,153.71,101.89,106.9,108.18,58
+SYN00680,2025-06-20 00:49:27,389,14,New product launch 🎉🚀 Check link in bio! #marketing #launch,223,4,0,0,1,1200,640,168.84,80.96,140.45,168.79,85
+SYN00681,2025-06-20 06:37:19,4465,129,Happy birthday to my best friend 🎂❤️ #friends #celebration,251,2,3,1,2,640,640,168.34,89.28,146.57,69.11,956
+SYN00682,2025-06-20 12:46:26,1281,123,Happy birthday to my best friend 🎂❤️ #friends #celebration,218,9,1,0,1,1080,1080,104.1,126.32,133.83,78.08,534
+SYN00683,2025-06-20 18:18:42,584,6,Weekend vibes 🌊☀️ #beach #relax #summer,102,9,3,0,3,640,640,135.98,131.11,177.48,71.77,277
+SYN00684,2025-06-21 00:26:11,235,23,Exciting news coming soon... Stay tuned! #teaser #announcement,151,8,5,0,2,750,640,155.19,163.63,121.24,77.78,97
+SYN00685,2025-06-21 06:16:17,437,31,Monday motivation 💪 Keep pushing! #gym #fitness #goals,121,6,4,0,2,1080,1080,139.03,89.53,97.39,134.93,150
+SYN00686,2025-06-21 12:16:48,511,43,Happy birthday to my best friend 🎂❤️ #friends #celebration,68,8,2,1,1,640,640,173.39,120.93,41.42,145.42,101
+SYN00687,2025-06-21 18:35:43,692,25,Happy birthday to my best friend 🎂❤️ #friends #celebration,52,4,2,1,1,640,640,117.85,103.29,35.06,176.11,215
+SYN00688,2025-06-22 00:28:07,111,1,Monday motivation 💪 Keep pushing! #gym #fitness #goals,216,7,5,0,2,640,750,127.88,100.47,137.82,64.77,21
+SYN00689,2025-06-22 06:45:10,900,69,New product launch 🎉🚀 Check link in bio! #marketing #launch,277,6,0,0,3,750,640,137.09,107.35,108.57,140.78,381
+SYN00690,2025-06-22 12:54:21,109,9,Weekend vibes 🌊☀️ #beach #relax #summer,127,6,2,0,1,640,1080,154.98,112.15,86.46,148.27,28
+SYN00691,2025-06-22 18:00:36,2856,219,Just finished reading this incredible book 📚 #reading #knowledge,29,7,4,1,3,1200,750,124.17,130.02,76.01,184.4,1238
+SYN00692,2025-06-23 00:57:20,160,4,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,231,2,6,0,1,1080,640,157.82,106.79,140.93,68.13,40
+SYN00693,2025-06-23 06:25:48,576,45,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,175,7,0,0,2,1080,1080,178.14,169.09,80.58,19.84,247
+SYN00694,2025-06-23 12:38:46,1348,107,Loving this beautiful sunset! #nature #photography #mood,140,6,2,0,2,640,1350,114.46,51.82,172.07,97.52,315
+SYN00695,2025-06-23 18:37:44,298,21,Weekend vibes 🌊☀️ #beach #relax #summer,165,6,1,0,1,750,640,125.06,162.16,197.28,236.39,82
+SYN00696,2025-06-24 00:48:34,607,48,Behind the scenes of our latest shoot 📸 #bts #creative,193,6,1,0,1,1200,1350,159.03,105.26,83.5,60.71,210
+SYN00697,2025-06-24 06:14:32,2258,194,Just finished reading this incredible book 📚 #reading #knowledge,99,5,3,0,2,1200,750,187.83,112.45,138.44,131.91,289
+SYN00698,2025-06-24 12:30:21,794,52,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,103,7,3,0,1,1080,1080,149.08,119.62,130.4,10.26,381
+SYN00699,2025-06-24 18:21:36,618,11,Behind the scenes of our latest shoot 📸 #bts #creative,22,5,4,0,1,1080,750,106.41,148.23,80.43,191.67,204
+SYN00700,2025-06-25 00:35:09,53,3,Exciting news coming soon... Stay tuned! #teaser #announcement,239,9,2,1,2,1200,1350,135.95,84.79,80.63,25.48,16
+SYN00701,2025-06-25 06:09:55,132,2,Behind the scenes of our latest shoot 📸 #bts #creative,35,6,4,0,2,1080,1350,158.81,93.73,110.71,2.4,58
+SYN00702,2025-06-25 12:31:43,1417,66,Behind the scenes of our latest shoot 📸 #bts #creative,84,5,4,0,1,640,1350,105.62,140.02,75.16,114.45,632
+SYN00703,2025-06-25 18:12:08,799,37,Just finished reading this incredible book 📚 #reading #knowledge,159,3,4,1,1,1200,1080,97.65,52.07,153.19,115.33,247
+SYN00704,2025-06-26 00:22:45,959,15,Exciting news coming soon... Stay tuned! #teaser #announcement,157,10,3,1,1,1080,1350,119.65,118.63,106.39,173.87,452
+SYN00705,2025-06-26 06:06:36,865,36,Behind the scenes of our latest shoot 📸 #bts #creative,17,3,3,0,2,640,1350,149.79,88.09,75.78,148.23,109
+SYN00706,2025-06-26 12:11:38,1896,38,Monday motivation 💪 Keep pushing! #gym #fitness #goals,38,4,3,0,1,640,1080,88.92,79.67,111.89,19.97,275
+SYN00707,2025-06-26 18:51:30,295,24,Throwback to an amazing trip ✈️ #travel #wanderlust,218,4,1,0,2,1200,1350,109.21,54.46,131.32,103.17,100
+SYN00708,2025-06-27 00:37:04,466,44,Happy birthday to my best friend 🎂❤️ #friends #celebration,137,5,1,0,2,640,640,138.21,150.89,89.64,78.63,113
+SYN00709,2025-06-27 06:27:15,117,2,New product launch 🎉🚀 Check link in bio! #marketing #launch,125,8,3,1,1,1200,1350,162.72,126.35,45.24,49.92,33
+SYN00710,2025-06-27 12:06:35,87,8,Happy birthday to my best friend 🎂❤️ #friends #celebration,153,2,6,0,1,640,1080,138.71,93.11,119.42,129.52,20
+SYN00711,2025-06-27 18:41:32,56,3,Loving this beautiful sunset! #nature #photography #mood,244,12,0,0,3,1200,1350,141.24,113.42,72.41,156.93,15
+SYN00712,2025-06-28 00:55:04,139,5,Behind the scenes of our latest shoot 📸 #bts #creative,16,4,2,0,1,1200,1080,160.15,76.28,87.22,73.76,60
+SYN00713,2025-06-28 06:01:15,2599,44,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,54,2,2,0,2,1200,1350,177.92,98.55,131.42,95.02,877
+SYN00714,2025-06-28 12:04:24,63,3,Weekend vibes 🌊☀️ #beach #relax #summer,248,3,0,0,3,1200,640,174.57,112.07,94.42,98.02,31
+SYN00715,2025-06-28 18:41:42,280,23,Loving this beautiful sunset! #nature #photography #mood,164,1,7,0,3,640,1080,68.76,122.56,110.06,80.25,116
+SYN00716,2025-06-29 00:30:19,85,6,Just finished reading this incredible book 📚 #reading #knowledge,190,8,3,0,1,1200,1080,132.94,135.68,165.86,90.77,18
+SYN00717,2025-06-29 06:11:57,196,3,Weekend vibes 🌊☀️ #beach #relax #summer,224,8,4,0,1,1080,1080,157.38,47.77,102.68,80.22,40
+SYN00718,2025-06-29 12:46:22,495,8,Weekend vibes 🌊☀️ #beach #relax #summer,97,6,6,0,3,640,1080,180.99,135.81,185.75,115.61,116
+SYN00719,2025-06-29 18:57:35,174,8,Just finished reading this incredible book 📚 #reading #knowledge,265,3,2,0,2,1200,1350,149.23,50.98,140.9,83.61,76
+SYN00720,2025-06-30 00:14:10,1492,55,Monday motivation 💪 Keep pushing! #gym #fitness #goals,82,5,1,0,1,640,1350,104.22,137.26,82.4,129.22,165
+SYN00721,2025-06-30 06:59:37,2542,79,Happy birthday to my best friend 🎂❤️ #friends #celebration,188,5,2,0,1,640,640,108.19,111.47,98.33,83.45,488
+SYN00722,2025-06-30 12:23:10,27,1,Loving this beautiful sunset! #nature #photography #mood,221,5,0,0,1,640,640,109.03,163.66,70.81,139.1,12
+SYN00723,2025-06-30 18:02:23,178,15,Happy birthday to my best friend 🎂❤️ #friends #celebration,243,3,1,0,3,640,1350,139.23,93.02,137.31,82.47,63
+SYN00724,2025-07-01 00:14:44,433,41,Exciting news coming soon... Stay tuned! #teaser #announcement,248,9,1,1,1,1200,750,115.61,151.23,161.36,137.26,83
+SYN00725,2025-07-01 06:52:20,1558,72,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,232,6,5,0,2,640,1080,38.66,73.3,102.46,71.81,292
+SYN00726,2025-07-01 12:52:50,234,21,Loving this beautiful sunset! #nature #photography #mood,128,7,2,1,2,1080,1350,94.65,124.24,49.85,149.84,104
+SYN00727,2025-07-01 18:06:35,394,15,Just finished reading this incredible book 📚 #reading #knowledge,273,5,2,0,2,640,640,116.67,38.48,127.62,29.99,180
+SYN00728,2025-07-02 00:51:36,101,5,Behind the scenes of our latest shoot 📸 #bts #creative,216,4,4,0,2,640,1080,89.13,155.32,84.83,109.74,20
+SYN00729,2025-07-02 06:49:55,64,2,Loving this beautiful sunset! #nature #photography #mood,104,4,1,0,3,1080,640,93.59,189.07,90.13,84.48,17
+SYN00730,2025-07-02 12:48:58,2286,155,Loving this beautiful sunset! #nature #photography #mood,231,3,4,0,1,1200,750,191.53,92.07,125.9,107.92,992
+SYN00731,2025-07-02 18:24:52,45,4,Throwback to an amazing trip ✈️ #travel #wanderlust,285,11,0,1,1,1080,1080,129.74,124.91,158.12,56.63,18
+SYN00732,2025-07-03 00:59:15,6597,424,Just finished reading this incredible book 📚 #reading #knowledge,240,4,5,0,2,750,750,118.42,137.75,140.88,101.24,2807
+SYN00733,2025-07-03 06:53:42,963,41,Just finished reading this incredible book 📚 #reading #knowledge,128,6,0,0,1,1080,750,150.02,57.99,130.03,60.08,296
+SYN00734,2025-07-03 12:19:27,912,62,Happy birthday to my best friend 🎂❤️ #friends #celebration,277,8,0,0,1,1200,750,164.38,90.04,109.5,99.28,424
+SYN00735,2025-07-03 18:43:36,805,17,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,282,4,2,1,1,1080,1350,197.22,87.56,68.78,95.1,185
+SYN00736,2025-07-04 00:17:42,298,27,Just finished reading this incredible book 📚 #reading #knowledge,73,10,2,0,1,640,640,181.16,216.28,127.18,124.85,48
+SYN00737,2025-07-04 06:35:56,646,36,New product launch 🎉🚀 Check link in bio! #marketing #launch,20,4,0,0,2,1200,1080,143.04,161.83,140.12,112.96,248
+SYN00738,2025-07-04 12:17:45,322,16,Just finished reading this incredible book 📚 #reading #knowledge,107,6,2,0,2,750,1350,84.02,111.32,94.17,194.52,102
+SYN00739,2025-07-04 18:20:09,783,49,New product launch 🎉🚀 Check link in bio! #marketing #launch,80,6,5,0,1,1200,640,99.93,151.16,102.18,87.05,346
+SYN00740,2025-07-05 00:49:42,387,26,Behind the scenes of our latest shoot 📸 #bts #creative,67,5,2,0,2,640,1350,117.94,128.45,153.85,104.03,51
+SYN00741,2025-07-05 06:40:45,129,2,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,299,4,4,0,1,750,640,145.2,143.72,101.26,253.29,56
+SYN00742,2025-07-05 12:54:54,142,10,Monday motivation 💪 Keep pushing! #gym #fitness #goals,260,7,1,1,2,1200,1080,132.83,77.86,105.53,99.94,31
+SYN00743,2025-07-05 18:10:33,124,4,Loving this beautiful sunset! #nature #photography #mood,285,3,2,1,1,1200,1080,85.81,174.94,111.91,152.89,45
+SYN00744,2025-07-06 00:19:16,1293,96,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,59,6,0,1,2,640,1080,80.45,89.29,138.29,135.94,150
+SYN00745,2025-07-06 06:53:54,192,16,Happy birthday to my best friend 🎂❤️ #friends #celebration,225,5,1,0,1,1080,1080,137.77,91.36,125.27,215.07,66
+SYN00746,2025-07-06 12:20:38,41,3,Loving this beautiful sunset! #nature #photography #mood,61,2,1,1,1,1080,640,133.6,143.61,122.67,45.62,16
+SYN00747,2025-07-06 18:12:12,650,39,New product launch 🎉🚀 Check link in bio! #marketing #launch,280,5,0,0,2,750,1350,123.7,133.83,168.13,40.49,161
+SYN00748,2025-07-07 00:03:54,2483,141,Weekend vibes 🌊☀️ #beach #relax #summer,93,1,0,0,1,640,1080,144.49,120.93,100.67,59.7,462
+SYN00749,2025-07-07 06:45:05,1020,23,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,135,3,3,1,3,640,1080,167.4,153.58,81.73,117.78,321
+SYN00750,2025-07-07 12:12:30,196,16,Happy birthday to my best friend 🎂❤️ #friends #celebration,81,6,2,1,2,1080,1080,139.3,73.56,150.77,64.85,85
+SYN00751,2025-07-07 18:43:55,60,2,New product launch 🎉🚀 Check link in bio! #marketing #launch,245,6,1,0,1,1080,750,101.75,193.77,123.08,14.0,14
+SYN00752,2025-07-08 00:51:20,343,19,Happy birthday to my best friend 🎂❤️ #friends #celebration,65,12,4,1,2,750,1080,187.46,99.97,94.38,68.4,69
+SYN00753,2025-07-08 06:52:25,333,12,Happy birthday to my best friend 🎂❤️ #friends #celebration,119,3,2,1,1,1080,1080,124.71,116.46,102.4,126.59,70
+SYN00754,2025-07-08 12:15:53,126,3,Happy birthday to my best friend 🎂❤️ #friends #celebration,201,4,4,0,1,750,640,131.5,194.39,70.41,69.34,60
+SYN00755,2025-07-08 18:42:19,782,52,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,102,3,1,0,3,1200,750,110.39,91.62,123.11,161.41,191
+SYN00756,2025-07-09 00:49:20,3699,55,Weekend vibes 🌊☀️ #beach #relax #summer,65,4,3,1,1,750,640,97.77,160.92,63.85,59.36,375
+SYN00757,2025-07-09 06:55:24,527,41,New product launch 🎉🚀 Check link in bio! #marketing #launch,69,0,0,0,2,750,1350,100.21,111.43,138.87,110.64,217
+SYN00758,2025-07-09 12:55:01,489,19,Monday motivation 💪 Keep pushing! #gym #fitness #goals,147,7,2,0,1,750,750,93.62,86.33,96.72,92.41,186
+SYN00759,2025-07-09 18:25:42,131,1,New product launch 🎉🚀 Check link in bio! #marketing #launch,48,7,3,1,2,1200,640,39.7,104.65,66.21,118.48,20
+SYN00760,2025-07-10 00:19:57,2158,121,Just finished reading this incredible book 📚 #reading #knowledge,37,3,0,0,1,1080,640,125.31,142.65,153.4,123.0,1066
+SYN00761,2025-07-10 06:27:56,369,5,Loving this beautiful sunset! #nature #photography #mood,58,4,4,0,1,750,1350,163.07,160.57,193.97,181.33,127
+SYN00762,2025-07-10 12:19:51,201,7,Weekend vibes 🌊☀️ #beach #relax #summer,134,6,3,0,3,1080,1350,100.47,129.02,130.31,141.04,60
+SYN00763,2025-07-10 18:36:57,435,32,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,22,4,4,0,1,750,1080,206.78,56.08,105.01,91.07,110
+SYN00764,2025-07-11 00:23:36,711,11,Throwback to an amazing trip ✈️ #travel #wanderlust,45,3,0,1,2,1080,1080,171.59,145.42,81.4,137.58,327
+SYN00765,2025-07-11 06:49:53,477,41,Monday motivation 💪 Keep pushing! #gym #fitness #goals,110,4,0,0,1,750,750,129.45,114.31,124.16,143.76,94
+SYN00766,2025-07-11 12:47:22,1715,18,Loving this beautiful sunset! #nature #photography #mood,291,7,3,0,1,1080,750,96.67,75.9,137.29,202.02,368
+SYN00767,2025-07-11 18:44:41,640,21,Throwback to an amazing trip ✈️ #travel #wanderlust,95,5,4,1,2,640,1350,82.09,133.86,115.24,102.93,95
+SYN00768,2025-07-12 00:20:17,287,22,Just finished reading this incredible book 📚 #reading #knowledge,13,4,1,1,1,1200,750,126.59,165.35,146.34,106.27,116
+SYN00769,2025-07-12 06:25:40,653,25,New product launch 🎉🚀 Check link in bio! #marketing #launch,232,11,4,0,1,750,1080,132.04,120.27,167.99,169.05,221
+SYN00770,2025-07-12 12:34:36,735,14,New product launch 🎉🚀 Check link in bio! #marketing #launch,175,2,2,1,3,1200,1350,123.87,156.93,70.91,20.07,253
+SYN00771,2025-07-12 18:53:56,85,4,Weekend vibes 🌊☀️ #beach #relax #summer,287,4,1,0,2,750,640,162.08,138.5,125.29,100.79,16
+SYN00772,2025-07-13 00:24:05,1602,55,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,139,5,2,0,1,640,1350,174.91,139.01,48.38,141.24,577
+SYN00773,2025-07-13 06:39:46,281,24,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,40,4,1,0,1,640,750,144.18,107.78,86.51,157.12,114
+SYN00774,2025-07-13 12:25:19,290,11,Loving this beautiful sunset! #nature #photography #mood,20,4,2,0,2,1200,1080,145.79,152.75,140.2,10.58,71
+SYN00775,2025-07-13 18:23:08,994,81,Exciting news coming soon... Stay tuned! #teaser #announcement,105,1,3,0,3,750,1080,120.53,156.57,113.36,49.78,418
+SYN00776,2025-07-14 00:30:56,989,89,Just finished reading this incredible book 📚 #reading #knowledge,199,2,1,0,3,1080,640,129.85,151.71,58.62,0.0,237
+SYN00777,2025-07-14 06:22:45,174,9,Exciting news coming soon... Stay tuned! #teaser #announcement,201,9,2,0,3,750,640,142.35,107.45,151.75,149.28,70
+SYN00778,2025-07-14 12:08:19,1057,97,Happy birthday to my best friend 🎂❤️ #friends #celebration,275,6,4,0,1,1080,1350,120.5,159.4,95.99,119.2,120
+SYN00779,2025-07-14 18:28:00,206,9,Monday motivation 💪 Keep pushing! #gym #fitness #goals,137,7,0,0,3,1200,1080,149.83,135.45,144.78,173.86,66
+SYN00780,2025-07-15 00:08:30,3581,347,New product launch 🎉🚀 Check link in bio! #marketing #launch,247,6,4,0,3,1200,640,98.31,81.11,132.94,111.31,1747
+SYN00781,2025-07-15 06:56:38,149,3,Loving this beautiful sunset! #nature #photography #mood,121,4,2,0,1,640,640,108.03,104.74,85.84,210.84,73
+SYN00782,2025-07-15 12:03:36,538,39,Exciting news coming soon... Stay tuned! #teaser #announcement,154,10,0,0,1,1080,1350,98.59,98.78,145.41,67.56,114
+SYN00783,2025-07-15 18:22:04,158,9,Weekend vibes 🌊☀️ #beach #relax #summer,74,3,1,0,1,750,1350,109.94,40.48,126.15,93.48,44
+SYN00784,2025-07-16 00:19:15,5809,261,Behind the scenes of our latest shoot 📸 #bts #creative,256,9,1,0,2,640,1080,121.38,160.14,121.13,128.58,727
+SYN00785,2025-07-16 06:30:27,91,6,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,232,0,1,0,1,1200,750,160.87,244.05,98.61,77.93,41
+SYN00786,2025-07-16 12:52:21,757,56,New product launch 🎉🚀 Check link in bio! #marketing #launch,115,8,3,0,1,640,750,131.24,168.33,76.4,128.77,248
+SYN00787,2025-07-16 18:55:23,167,2,Loving this beautiful sunset! #nature #photography #mood,190,7,1,1,1,750,1080,91.47,126.51,100.35,105.02,42
+SYN00788,2025-07-17 00:58:06,264,7,Throwback to an amazing trip ✈️ #travel #wanderlust,193,1,1,1,1,750,750,87.94,99.37,99.58,102.4,38
+SYN00789,2025-07-17 06:30:10,695,52,Monday motivation 💪 Keep pushing! #gym #fitness #goals,235,3,4,1,1,1200,1080,117.52,83.0,144.81,104.36,333
+SYN00790,2025-07-17 12:41:32,1754,123,Happy birthday to my best friend 🎂❤️ #friends #celebration,274,4,1,0,2,640,1080,155.03,126.03,57.29,141.74,547
+SYN00791,2025-07-17 18:48:43,2830,274,Weekend vibes 🌊☀️ #beach #relax #summer,287,4,2,0,1,1080,640,172.09,158.73,166.48,94.57,603
+SYN00792,2025-07-18 00:20:05,64,5,Just finished reading this incredible book 📚 #reading #knowledge,98,5,2,0,3,1080,750,82.28,93.02,168.4,59.6,15
+SYN00793,2025-07-18 06:36:54,556,53,Weekend vibes 🌊☀️ #beach #relax #summer,185,8,0,1,3,1080,1080,141.17,222.57,92.56,113.02,116
+SYN00794,2025-07-18 12:01:30,2325,170,Happy birthday to my best friend 🎂❤️ #friends #celebration,27,8,1,0,3,750,750,117.94,64.64,164.06,81.47,792
+SYN00795,2025-07-18 18:11:53,53,2,Behind the scenes of our latest shoot 📸 #bts #creative,115,4,3,0,2,640,750,120.27,128.98,79.8,65.04,25
+SYN00796,2025-07-19 00:31:21,588,11,Just finished reading this incredible book 📚 #reading #knowledge,280,1,3,0,1,1080,1350,98.07,122.81,154.45,32.11,260
+SYN00797,2025-07-19 06:00:38,402,32,Just finished reading this incredible book 📚 #reading #knowledge,176,7,1,0,1,640,750,123.4,120.27,86.31,151.9,114
+SYN00798,2025-07-19 12:53:17,663,45,Loving this beautiful sunset! #nature #photography #mood,22,3,1,0,1,1200,1080,96.72,97.25,151.17,139.81,285
+SYN00799,2025-07-19 18:58:42,160,2,Weekend vibes 🌊☀️ #beach #relax #summer,41,2,0,0,3,1080,640,122.02,123.3,64.69,173.33,43
+SYN00800,2025-07-20 00:02:52,72,3,New product launch 🎉🚀 Check link in bio! #marketing #launch,49,7,0,1,1,640,750,164.45,102.01,152.9,110.12,14
+SYN00801,2025-07-20 06:10:52,41,4,Happy birthday to my best friend 🎂❤️ #friends #celebration,157,2,2,0,1,750,1080,148.94,171.52,160.1,158.53,20
+SYN00802,2025-07-20 12:12:33,1302,72,Behind the scenes of our latest shoot 📸 #bts #creative,227,8,8,0,2,1200,1350,187.41,184.83,63.56,67.53,288
+SYN00803,2025-07-20 18:20:43,1518,74,Behind the scenes of our latest shoot 📸 #bts #creative,228,6,2,0,3,1200,750,145.79,104.46,176.5,24.13,348
+SYN00804,2025-07-21 00:18:01,580,30,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,91,4,4,0,2,1200,640,135.24,54.2,150.65,76.18,288
+SYN00805,2025-07-21 06:28:03,213,6,Monday motivation 💪 Keep pushing! #gym #fitness #goals,217,6,2,0,2,1200,750,146.59,132.71,45.07,100.73,33
+SYN00806,2025-07-21 12:42:03,58,3,Loving this beautiful sunset! #nature #photography #mood,210,5,2,0,1,750,1080,106.73,131.26,97.85,126.22,23
+SYN00807,2025-07-21 18:07:35,793,34,Loving this beautiful sunset! #nature #photography #mood,47,3,3,0,2,750,750,67.42,124.21,151.32,167.64,376
+SYN00808,2025-07-22 00:13:48,108,2,Throwback to an amazing trip ✈️ #travel #wanderlust,220,9,3,1,1,1080,750,153.89,141.32,140.31,124.49,33
+SYN00809,2025-07-22 06:14:54,172,14,Loving this beautiful sunset! #nature #photography #mood,258,5,2,0,3,750,1350,76.14,175.26,118.91,211.58,17
+SYN00810,2025-07-22 12:23:04,200,9,Just finished reading this incredible book 📚 #reading #knowledge,236,5,3,0,1,750,750,163.65,153.32,147.48,115.39,50
+SYN00811,2025-07-22 18:32:38,318,27,Throwback to an amazing trip ✈️ #travel #wanderlust,57,6,1,0,1,1200,640,152.52,141.26,84.41,114.53,46
+SYN00812,2025-07-23 00:51:12,162,14,Behind the scenes of our latest shoot 📸 #bts #creative,27,5,6,1,3,750,750,104.51,150.16,116.66,125.22,43
+SYN00813,2025-07-23 06:40:34,420,12,New product launch 🎉🚀 Check link in bio! #marketing #launch,205,4,2,0,1,1200,1350,116.92,130.06,85.4,127.05,175
+SYN00814,2025-07-23 12:33:16,191,13,Exciting news coming soon... Stay tuned! #teaser #announcement,196,3,4,0,3,640,1080,129.65,82.18,119.72,126.41,53
+SYN00815,2025-07-23 18:39:55,936,49,Monday motivation 💪 Keep pushing! #gym #fitness #goals,233,2,3,0,3,640,750,102.33,178.02,150.04,54.55,255
+SYN00816,2025-07-24 00:03:09,1390,124,Monday motivation 💪 Keep pushing! #gym #fitness #goals,238,6,1,0,2,640,750,146.22,124.1,142.35,148.35,449
+SYN00817,2025-07-24 06:08:24,460,14,New product launch 🎉🚀 Check link in bio! #marketing #launch,86,3,1,0,1,640,1350,148.86,82.16,122.8,222.76,153
+SYN00818,2025-07-24 12:20:14,703,50,New product launch 🎉🚀 Check link in bio! #marketing #launch,197,4,0,0,1,640,1350,86.71,74.88,149.64,70.27,311
+SYN00819,2025-07-24 18:25:31,5123,331,Exciting news coming soon... Stay tuned! #teaser #announcement,279,6,0,0,3,640,1350,105.31,83.29,153.09,108.14,1144
+SYN00820,2025-07-25 00:57:20,99,4,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,104,4,3,1,3,640,750,128.9,70.69,177.91,48.22,42
+SYN00821,2025-07-25 06:58:00,92,2,Weekend vibes 🌊☀️ #beach #relax #summer,141,7,2,0,1,1200,640,164.22,146.76,155.86,143.84,30
+SYN00822,2025-07-25 12:13:43,929,64,Monday motivation 💪 Keep pushing! #gym #fitness #goals,48,9,4,1,1,1200,1350,149.57,113.0,137.97,143.79,205
+SYN00823,2025-07-25 18:15:28,4171,319,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,81,10,5,0,1,1200,1080,60.07,151.04,147.69,42.32,909
+SYN00824,2025-07-26 00:15:33,295,11,Loving this beautiful sunset! #nature #photography #mood,290,7,2,0,3,1200,750,121.24,166.78,123.52,50.94,72
+SYN00825,2025-07-26 06:19:00,3204,218,New product launch 🎉🚀 Check link in bio! #marketing #launch,169,6,0,0,1,750,1080,144.18,156.43,105.2,16.33,1118
+SYN00826,2025-07-26 12:02:13,453,21,Throwback to an amazing trip ✈️ #travel #wanderlust,196,5,8,0,1,750,1080,106.0,145.36,145.37,180.67,87
+SYN00827,2025-07-26 18:35:05,178,13,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,200,4,8,1,2,1080,640,103.68,131.5,141.5,72.26,83
+SYN00828,2025-07-27 00:11:24,123,3,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,129,2,4,0,1,750,1080,107.59,112.39,125.22,103.96,41
+SYN00829,2025-07-27 06:45:19,859,77,Monday motivation 💪 Keep pushing! #gym #fitness #goals,229,3,0,0,3,1200,1350,120.76,115.05,108.19,93.5,402
+SYN00830,2025-07-27 12:37:00,135,5,Behind the scenes of our latest shoot 📸 #bts #creative,62,4,2,0,1,1200,1350,100.63,143.37,106.25,154.48,16
+SYN00831,2025-07-27 18:30:52,445,19,Throwback to an amazing trip ✈️ #travel #wanderlust,231,10,1,0,1,640,750,149.8,81.55,100.7,139.71,105
+SYN00832,2025-07-28 00:13:34,2698,41,Weekend vibes 🌊☀️ #beach #relax #summer,140,2,0,0,1,640,640,104.18,117.84,158.95,137.31,294
+SYN00833,2025-07-28 06:19:32,279,6,Loving this beautiful sunset! #nature #photography #mood,246,1,1,1,1,1080,640,98.92,90.29,156.24,73.46,58
+SYN00834,2025-07-28 12:01:19,1952,110,Exciting news coming soon... Stay tuned! #teaser #announcement,255,4,2,1,1,750,1080,118.04,166.92,154.74,140.66,868
+SYN00835,2025-07-28 18:48:53,94,3,Happy birthday to my best friend 🎂❤️ #friends #celebration,235,9,2,1,1,1200,640,174.37,148.68,78.18,151.78,11
+SYN00836,2025-07-29 00:54:44,213,18,Behind the scenes of our latest shoot 📸 #bts #creative,217,6,1,0,1,750,1080,145.76,205.5,102.42,139.33,58
+SYN00837,2025-07-29 06:03:22,75,1,Monday motivation 💪 Keep pushing! #gym #fitness #goals,105,10,0,0,3,1080,1080,147.67,89.69,105.99,51.99,11
+SYN00838,2025-07-29 12:46:51,440,19,Behind the scenes of our latest shoot 📸 #bts #creative,209,6,0,0,1,640,640,138.59,93.98,93.78,59.16,117
+SYN00839,2025-07-29 18:20:52,1029,42,Throwback to an amazing trip ✈️ #travel #wanderlust,256,4,4,1,3,1200,750,101.59,122.3,180.19,188.17,448
+SYN00840,2025-07-30 00:28:19,442,5,Just finished reading this incredible book 📚 #reading #knowledge,81,4,1,0,2,640,1080,110.8,90.98,129.02,197.48,154
+SYN00841,2025-07-30 06:20:50,1759,37,Weekend vibes 🌊☀️ #beach #relax #summer,194,9,1,0,1,1200,1350,105.7,141.5,126.5,106.85,694
+SYN00842,2025-07-30 12:28:02,164,8,Loving this beautiful sunset! #nature #photography #mood,15,5,2,0,1,640,1350,162.75,117.96,98.69,106.79,39
+SYN00843,2025-07-30 18:25:55,529,29,Behind the scenes of our latest shoot 📸 #bts #creative,215,4,1,0,1,640,640,138.86,100.46,145.17,117.08,253
+SYN00844,2025-07-31 00:58:32,214,10,Weekend vibes 🌊☀️ #beach #relax #summer,41,2,2,0,1,1080,640,79.98,163.5,191.7,136.06,82
+SYN00845,2025-07-31 06:57:53,623,36,Happy birthday to my best friend 🎂❤️ #friends #celebration,108,5,1,0,1,750,1080,173.58,46.02,117.83,45.09,167
+SYN00846,2025-07-31 12:34:54,738,47,Loving this beautiful sunset! #nature #photography #mood,265,4,2,1,1,640,1080,120.04,141.68,106.83,120.37,200
+SYN00847,2025-07-31 18:20:56,811,9,Happy birthday to my best friend 🎂❤️ #friends #celebration,196,5,4,1,2,1200,1350,149.6,97.95,111.83,63.62,379
+SYN00848,2025-08-01 00:56:16,112,6,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,85,2,3,0,1,750,1080,161.57,152.67,103.73,109.09,37
+SYN00849,2025-08-01 06:25:49,139,13,Behind the scenes of our latest shoot 📸 #bts #creative,186,6,1,1,1,750,1350,53.14,162.25,114.9,70.23,53
+SYN00850,2025-08-01 12:19:26,173,10,Happy birthday to my best friend 🎂❤️ #friends #celebration,296,5,2,0,1,640,1080,143.64,28.95,93.6,80.83,46
+SYN00851,2025-08-01 18:58:06,303,22,Weekend vibes 🌊☀️ #beach #relax #summer,264,4,2,1,2,640,750,122.42,111.54,83.97,118.17,57
+SYN00852,2025-08-02 00:59:44,448,17,Just finished reading this incredible book 📚 #reading #knowledge,199,4,0,0,1,640,750,57.34,122.33,114.26,82.22,174
+SYN00853,2025-08-02 06:23:16,944,75,Exciting news coming soon... Stay tuned! #teaser #announcement,136,2,5,0,3,750,1350,96.02,25.69,117.84,60.55,324
+SYN00854,2025-08-02 12:55:30,146,12,New product launch 🎉🚀 Check link in bio! #marketing #launch,296,4,3,0,1,1080,750,116.36,129.11,105.44,175.41,44
+SYN00855,2025-08-02 18:45:03,59,3,Just finished reading this incredible book 📚 #reading #knowledge,263,6,3,0,3,640,750,155.37,98.88,165.99,61.2,21
+SYN00856,2025-08-03 00:07:50,5361,525,Monday motivation 💪 Keep pushing! #gym #fitness #goals,222,5,4,0,1,750,640,124.71,71.77,129.54,6.03,983
+SYN00857,2025-08-03 06:50:18,104,2,Just finished reading this incredible book 📚 #reading #knowledge,259,7,5,0,3,750,1080,134.44,93.98,140.99,135.59,43
+SYN00858,2025-08-03 12:17:15,1101,13,Happy birthday to my best friend 🎂❤️ #friends #celebration,93,1,1,1,2,1200,640,119.32,87.07,141.92,96.96,528
+SYN00859,2025-08-03 18:22:33,419,33,Monday motivation 💪 Keep pushing! #gym #fitness #goals,22,2,2,0,1,640,1350,162.64,97.17,118.66,108.68,191
+SYN00860,2025-08-04 00:46:23,545,45,Just finished reading this incredible book 📚 #reading #knowledge,54,5,2,0,1,1080,640,145.63,127.4,122.65,117.12,125
+SYN00861,2025-08-04 06:47:11,403,8,New product launch 🎉🚀 Check link in bio! #marketing #launch,136,6,1,1,1,1200,1350,134.89,159.25,84.89,167.18,106
+SYN00862,2025-08-04 12:16:07,254,9,Weekend vibes 🌊☀️ #beach #relax #summer,123,8,4,0,3,640,750,95.71,116.89,137.96,193.87,108
+SYN00863,2025-08-04 18:05:57,704,8,Exciting news coming soon... Stay tuned! #teaser #announcement,285,5,0,0,2,1200,640,133.6,164.11,103.33,121.41,238
+SYN00864,2025-08-05 00:50:19,238,9,Happy birthday to my best friend 🎂❤️ #friends #celebration,214,9,5,0,1,640,750,213.46,78.16,92.61,57.09,76
+SYN00865,2025-08-05 06:57:59,1635,130,Behind the scenes of our latest shoot 📸 #bts #creative,282,1,0,0,1,1200,1080,153.86,126.12,160.57,116.57,770
+SYN00866,2025-08-05 12:11:07,798,45,Loving this beautiful sunset! #nature #photography #mood,67,3,1,1,1,1080,750,107.82,204.26,68.37,136.51,251
+SYN00867,2025-08-05 18:06:12,828,34,Throwback to an amazing trip ✈️ #travel #wanderlust,228,5,2,0,2,1200,1080,185.57,56.38,175.17,155.16,253
+SYN00868,2025-08-06 00:17:11,220,10,Behind the scenes of our latest shoot 📸 #bts #creative,118,4,1,0,2,1200,750,106.5,54.85,172.4,116.18,26
+SYN00869,2025-08-06 06:19:05,304,3,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,288,2,0,0,1,1200,640,151.43,171.2,107.22,84.78,39
+SYN00870,2025-08-06 12:22:51,97,4,Happy birthday to my best friend 🎂❤️ #friends #celebration,183,4,0,0,1,640,640,128.61,128.82,177.48,69.19,10
+SYN00871,2025-08-06 18:45:23,264,18,Loving this beautiful sunset! #nature #photography #mood,273,2,0,1,1,640,750,135.46,95.94,83.91,104.76,123
+SYN00872,2025-08-07 00:01:29,116,11,Weekend vibes 🌊☀️ #beach #relax #summer,120,3,1,1,1,1080,1350,136.56,74.81,149.79,42.45,31
+SYN00873,2025-08-07 06:45:45,1950,168,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,196,9,3,0,1,1200,1350,122.57,118.56,115.59,127.75,560
+SYN00874,2025-08-07 12:56:27,429,5,Throwback to an amazing trip ✈️ #travel #wanderlust,278,5,5,0,1,750,1080,118.32,125.34,51.78,117.98,188
+SYN00875,2025-08-07 18:54:09,495,45,Happy birthday to my best friend 🎂❤️ #friends #celebration,238,2,1,0,1,1200,1080,90.49,125.54,92.91,117.76,170
+SYN00876,2025-08-08 00:08:59,308,25,Behind the scenes of our latest shoot 📸 #bts #creative,165,6,0,0,3,750,750,96.25,74.42,108.89,142.29,106
+SYN00877,2025-08-08 06:46:19,511,41,Just finished reading this incredible book 📚 #reading #knowledge,198,6,0,0,2,750,640,140.02,106.52,142.27,175.29,112
+SYN00878,2025-08-08 12:14:28,7769,398,Behind the scenes of our latest shoot 📸 #bts #creative,281,6,3,1,3,1200,1080,109.52,97.28,98.3,106.83,3368
+SYN00879,2025-08-08 18:00:40,281,13,Behind the scenes of our latest shoot 📸 #bts #creative,11,4,3,0,1,750,750,102.7,145.86,105.44,113.46,47
+SYN00880,2025-08-09 00:12:19,185,7,Throwback to an amazing trip ✈️ #travel #wanderlust,255,8,3,0,3,750,1080,214.82,76.78,133.93,93.37,22
+SYN00881,2025-08-09 06:32:26,762,12,Happy birthday to my best friend 🎂❤️ #friends #celebration,219,5,1,0,2,1200,640,204.68,123.04,132.08,134.82,135
+SYN00882,2025-08-09 12:42:29,19,1,Happy birthday to my best friend 🎂❤️ #friends #celebration,295,8,0,0,1,640,1080,147.42,225.37,111.79,109.66,4
+SYN00883,2025-08-09 18:50:06,436,14,Monday motivation 💪 Keep pushing! #gym #fitness #goals,22,9,1,0,1,1200,750,151.65,74.05,104.4,161.98,93
+SYN00884,2025-08-10 00:53:36,258,14,Behind the scenes of our latest shoot 📸 #bts #creative,105,5,6,0,2,1080,1080,105.63,90.11,147.88,161.03,95
+SYN00885,2025-08-10 06:20:24,123,10,Weekend vibes 🌊☀️ #beach #relax #summer,230,6,2,0,3,750,1350,94.44,116.25,104.2,124.22,23
+SYN00886,2025-08-10 12:15:28,742,39,Loving this beautiful sunset! #nature #photography #mood,247,6,3,0,1,1080,1080,119.79,2.31,73.37,106.42,275
+SYN00887,2025-08-10 18:33:56,430,7,Loving this beautiful sunset! #nature #photography #mood,103,6,1,1,1,750,640,130.01,62.93,101.2,97.7,59
+SYN00888,2025-08-11 00:41:48,46,4,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,278,6,2,0,2,640,640,151.39,132.43,134.14,131.62,7
+SYN00889,2025-08-11 06:46:19,186,18,Throwback to an amazing trip ✈️ #travel #wanderlust,180,2,0,1,3,750,640,75.09,112.97,109.77,131.74,56
+SYN00890,2025-08-11 12:46:39,13,1,Behind the scenes of our latest shoot 📸 #bts #creative,103,2,5,0,2,1200,640,194.42,162.19,97.4,97.69,6
+SYN00891,2025-08-11 18:15:24,574,57,Weekend vibes 🌊☀️ #beach #relax #summer,158,6,1,1,1,750,750,137.44,110.48,71.08,122.98,255
+SYN00892,2025-08-12 00:49:16,567,33,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,121,8,3,0,1,1080,1080,83.48,106.95,109.96,75.16,276
+SYN00893,2025-08-12 06:26:21,156,15,Happy birthday to my best friend 🎂❤️ #friends #celebration,64,6,2,0,1,1200,1080,134.72,91.89,122.98,130.29,56
+SYN00894,2025-08-12 12:55:24,771,13,Loving this beautiful sunset! #nature #photography #mood,125,8,2,1,3,1080,1080,102.93,106.29,79.74,78.94,286
+SYN00895,2025-08-12 18:06:29,87,4,New product launch 🎉🚀 Check link in bio! #marketing #launch,152,5,1,0,2,640,1080,100.82,71.54,108.37,144.74,30
+SYN00896,2025-08-13 00:26:57,126,4,Monday motivation 💪 Keep pushing! #gym #fitness #goals,210,6,2,0,1,1080,750,98.13,114.1,76.71,95.75,44
+SYN00897,2025-08-13 06:48:50,666,18,Weekend vibes 🌊☀️ #beach #relax #summer,189,8,0,0,1,1080,640,122.31,81.15,110.49,185.32,106
+SYN00898,2025-08-13 12:04:15,177,4,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,211,2,2,0,3,1080,1080,193.08,71.57,175.39,111.76,56
+SYN00899,2025-08-13 18:11:48,374,25,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,62,8,1,0,2,1200,1080,132.78,94.42,121.01,120.71,95
+SYN00900,2025-08-14 00:30:38,205,16,Weekend vibes 🌊☀️ #beach #relax #summer,189,2,0,0,3,640,640,150.82,138.05,59.64,47.06,57
+SYN00901,2025-08-14 06:32:24,246,15,Just finished reading this incredible book 📚 #reading #knowledge,146,8,6,0,1,640,1350,158.16,125.69,126.59,173.29,76
+SYN00902,2025-08-14 12:41:37,260,6,New product launch 🎉🚀 Check link in bio! #marketing #launch,191,3,2,0,2,640,1350,125.66,146.7,160.91,108.29,39
+SYN00903,2025-08-14 18:00:09,173,14,Happy birthday to my best friend 🎂❤️ #friends #celebration,10,9,4,1,2,1080,640,95.17,83.07,66.56,188.28,42
+SYN00904,2025-08-15 00:47:51,580,39,Loving this beautiful sunset! #nature #photography #mood,53,7,0,0,1,1200,1080,82.04,119.47,78.41,112.17,73
+SYN00905,2025-08-15 06:13:17,190,9,Behind the scenes of our latest shoot 📸 #bts #creative,236,7,1,0,3,1200,640,118.38,188.07,124.04,100.36,93
+SYN00906,2025-08-15 12:55:13,411,29,Weekend vibes 🌊☀️ #beach #relax #summer,107,4,1,1,1,1200,1080,164.32,175.9,111.95,86.98,61
+SYN00907,2025-08-15 18:55:22,168,6,Throwback to an amazing trip ✈️ #travel #wanderlust,217,8,2,0,2,1080,1080,158.06,69.01,157.39,138.9,34
+SYN00908,2025-08-16 00:14:36,64,3,New product launch 🎉🚀 Check link in bio! #marketing #launch,274,3,1,0,3,640,1350,137.69,79.66,108.68,133.43,29
+SYN00909,2025-08-16 06:17:08,1206,112,Monday motivation 💪 Keep pushing! #gym #fitness #goals,297,5,1,0,1,1080,1350,141.67,187.9,143.89,49.97,353
+SYN00910,2025-08-16 12:53:10,735,27,Monday motivation 💪 Keep pushing! #gym #fitness #goals,280,3,1,0,2,1200,1080,125.9,138.06,168.48,84.4,113
+SYN00911,2025-08-16 18:16:55,6288,329,Throwback to an amazing trip ✈️ #travel #wanderlust,149,4,2,0,1,1080,1080,115.56,112.37,84.63,142.51,1595
+SYN00912,2025-08-17 00:30:24,115,10,New product launch 🎉🚀 Check link in bio! #marketing #launch,246,2,3,0,2,750,1080,107.85,107.9,141.17,81.0,17
+SYN00913,2025-08-17 06:06:13,314,23,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,81,2,3,0,3,640,1350,85.86,129.1,100.97,73.23,57
+SYN00914,2025-08-17 12:52:16,346,5,Monday motivation 💪 Keep pushing! #gym #fitness #goals,164,5,0,1,2,640,1080,183.91,129.6,37.47,118.83,42
+SYN00915,2025-08-17 18:36:33,1322,31,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,199,9,7,0,2,1200,640,135.13,98.67,131.67,113.92,364
+SYN00916,2025-08-18 00:03:43,220,2,Just finished reading this incredible book 📚 #reading #knowledge,277,6,2,0,1,1080,750,116.73,113.47,135.98,89.12,93
+SYN00917,2025-08-18 06:21:02,99,7,New product launch 🎉🚀 Check link in bio! #marketing #launch,116,5,2,0,1,1200,750,184.63,97.27,60.78,189.53,33
+SYN00918,2025-08-18 12:37:04,1719,86,Weekend vibes 🌊☀️ #beach #relax #summer,241,1,2,0,1,1080,1080,190.36,126.75,99.11,103.29,589
+SYN00919,2025-08-18 18:30:02,276,6,Behind the scenes of our latest shoot 📸 #bts #creative,51,6,2,0,2,750,640,212.35,90.5,93.19,53.08,50
+SYN00920,2025-08-19 00:14:12,1158,111,Loving this beautiful sunset! #nature #photography #mood,199,6,0,0,1,640,1080,122.55,69.29,143.35,37.15,275
+SYN00921,2025-08-19 06:55:53,1007,58,Just finished reading this incredible book 📚 #reading #knowledge,148,3,3,0,2,640,640,133.16,179.02,60.78,156.01,441
+SYN00922,2025-08-19 12:01:02,389,12,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,112,4,0,0,1,1080,1350,149.53,117.22,118.74,60.62,53
+SYN00923,2025-08-19 18:20:40,327,18,New product launch 🎉🚀 Check link in bio! #marketing #launch,180,4,1,0,2,640,1350,179.87,187.88,33.11,111.37,145
+SYN00924,2025-08-20 00:47:54,252,18,Just finished reading this incredible book 📚 #reading #knowledge,282,4,4,0,1,1080,1080,131.86,42.71,128.28,70.67,74
+SYN00925,2025-08-20 06:47:22,396,7,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,230,5,2,1,2,1200,1350,100.5,62.02,119.38,105.4,172
+SYN00926,2025-08-20 12:11:28,1137,39,Behind the scenes of our latest shoot 📸 #bts #creative,222,7,3,1,2,750,1080,107.4,138.67,97.12,125.66,258
+SYN00927,2025-08-20 18:24:44,155,13,Behind the scenes of our latest shoot 📸 #bts #creative,65,7,3,0,3,1080,750,165.32,117.25,164.99,48.55,37
+SYN00928,2025-08-21 00:27:13,460,24,Throwback to an amazing trip ✈️ #travel #wanderlust,111,5,3,0,2,750,640,148.63,73.69,23.19,89.49,184
+SYN00929,2025-08-21 06:35:52,105,6,Happy birthday to my best friend 🎂❤️ #friends #celebration,201,13,1,0,2,1200,640,124.81,165.46,114.36,79.69,43
+SYN00930,2025-08-21 12:52:50,122,6,Monday motivation 💪 Keep pushing! #gym #fitness #goals,209,8,1,0,3,1200,750,122.84,85.2,156.92,66.56,23
+SYN00931,2025-08-21 18:08:30,389,5,Behind the scenes of our latest shoot 📸 #bts #creative,242,2,2,0,2,1200,750,124.81,167.94,119.51,93.1,190
+SYN00932,2025-08-22 00:06:24,38,1,Exciting news coming soon... Stay tuned! #teaser #announcement,236,3,1,1,1,1080,750,167.17,117.18,162.81,81.93,5
+SYN00933,2025-08-22 06:06:44,4782,240,Behind the scenes of our latest shoot 📸 #bts #creative,148,5,2,0,3,750,750,106.33,77.2,99.23,149.28,609
+SYN00934,2025-08-22 12:47:50,96,3,Just finished reading this incredible book 📚 #reading #knowledge,158,9,4,1,2,750,1350,93.6,93.25,109.15,77.79,32
+SYN00935,2025-08-22 18:08:37,384,6,Loving this beautiful sunset! #nature #photography #mood,124,7,5,0,1,640,640,184.5,174.89,158.16,130.29,149
+SYN00936,2025-08-23 00:07:55,1639,141,New product launch 🎉🚀 Check link in bio! #marketing #launch,72,6,1,0,2,1080,640,130.75,108.09,146.31,128.71,794
+SYN00937,2025-08-23 06:33:20,143,14,Just finished reading this incredible book 📚 #reading #knowledge,113,7,3,0,3,640,750,127.62,158.89,198.97,42.45,37
+SYN00938,2025-08-23 12:45:56,25,2,Happy birthday to my best friend 🎂❤️ #friends #celebration,165,5,1,1,3,640,1080,150.13,176.02,118.6,87.24,3
+SYN00939,2025-08-23 18:27:48,237,21,Behind the scenes of our latest shoot 📸 #bts #creative,282,6,2,0,3,1080,1080,100.33,116.78,122.01,105.05,81
+SYN00940,2025-08-24 00:31:33,141,4,Weekend vibes 🌊☀️ #beach #relax #summer,15,4,4,1,1,640,1080,152.51,111.07,98.85,121.94,30
+SYN00941,2025-08-24 06:46:58,26,3,New product launch 🎉🚀 Check link in bio! #marketing #launch,156,3,2,0,1,640,1080,118.52,103.8,107.86,99.36,7
+SYN00942,2025-08-24 12:24:20,568,16,Just finished reading this incredible book 📚 #reading #knowledge,193,7,1,0,1,640,1350,163.77,134.08,152.73,156.89,168
+SYN00943,2025-08-24 18:51:34,517,49,Exciting news coming soon... Stay tuned! #teaser #announcement,37,6,3,1,1,1200,640,83.99,180.24,114.99,114.71,65
+SYN00944,2025-08-25 00:50:44,1589,158,Loving this beautiful sunset! #nature #photography #mood,47,4,3,0,3,1080,640,143.52,70.92,86.74,130.05,468
+SYN00945,2025-08-25 06:45:24,105,8,Monday motivation 💪 Keep pushing! #gym #fitness #goals,128,5,3,1,1,1200,640,123.06,128.77,101.84,83.35,28
+SYN00946,2025-08-25 12:11:53,59,6,New product launch 🎉🚀 Check link in bio! #marketing #launch,253,5,4,0,2,640,1080,108.86,127.04,111.84,130.7,23
+SYN00947,2025-08-25 18:58:49,248,15,Happy birthday to my best friend 🎂❤️ #friends #celebration,77,3,2,1,2,640,750,153.14,47.83,89.01,197.14,89
+SYN00948,2025-08-26 00:01:22,363,12,Weekend vibes 🌊☀️ #beach #relax #summer,223,2,3,0,2,1200,1080,125.55,84.5,98.97,133.7,63
+SYN00949,2025-08-26 06:19:28,1219,60,Exciting news coming soon... Stay tuned! #teaser #announcement,227,1,1,0,1,640,640,143.98,92.7,80.01,159.64,222
+SYN00950,2025-08-26 12:52:36,2192,139,Monday motivation 💪 Keep pushing! #gym #fitness #goals,186,3,1,0,1,1080,1080,167.97,150.56,100.21,96.88,439
+SYN00951,2025-08-26 18:52:29,1733,29,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,173,2,1,0,1,750,750,153.74,157.56,155.82,151.59,297
+SYN00952,2025-08-27 00:41:44,562,37,Loving this beautiful sunset! #nature #photography #mood,67,6,1,1,1,1200,750,97.59,44.98,116.69,155.52,204
+SYN00953,2025-08-27 06:31:41,1053,104,Monday motivation 💪 Keep pushing! #gym #fitness #goals,278,4,3,0,3,750,1080,113.75,145.57,201.15,121.05,524
+SYN00954,2025-08-27 12:34:08,187,5,Behind the scenes of our latest shoot 📸 #bts #creative,67,4,4,0,2,750,640,143.78,140.4,88.26,106.64,67
+SYN00955,2025-08-27 18:00:50,494,40,Throwback to an amazing trip ✈️ #travel #wanderlust,297,7,2,0,1,750,1350,153.82,143.14,131.99,42.72,169
+SYN00956,2025-08-28 00:11:24,97,9,Weekend vibes 🌊☀️ #beach #relax #summer,114,4,2,0,3,1200,640,118.27,126.11,122.78,108.54,26
+SYN00957,2025-08-28 06:11:56,435,41,Exciting news coming soon... Stay tuned! #teaser #announcement,237,3,4,0,1,640,1350,135.94,158.02,137.77,135.44,98
+SYN00958,2025-08-28 12:24:29,449,43,Monday motivation 💪 Keep pushing! #gym #fitness #goals,256,4,2,0,2,1080,640,135.75,166.86,93.79,75.56,209
+SYN00959,2025-08-28 18:07:28,3186,181,Throwback to an amazing trip ✈️ #travel #wanderlust,197,4,2,0,1,640,1080,139.93,54.65,102.1,52.85,1553
+SYN00960,2025-08-29 00:14:40,307,30,Monday motivation 💪 Keep pushing! #gym #fitness #goals,92,5,2,1,2,1080,1350,94.63,118.05,129.25,114.59,92
+SYN00961,2025-08-29 06:08:07,449,35,Just finished reading this incredible book 📚 #reading #knowledge,195,6,1,0,1,640,640,87.55,109.82,97.34,120.38,97
+SYN00962,2025-08-29 12:30:23,536,13,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,261,3,5,1,1,750,1080,62.22,97.09,52.93,49.37,219
+SYN00963,2025-08-29 18:34:41,234,12,Loving this beautiful sunset! #nature #photography #mood,247,4,5,0,1,750,640,133.17,101.82,160.87,111.83,36
+SYN00964,2025-08-30 00:56:59,154,11,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,193,3,0,0,1,1080,750,89.07,127.47,146.08,123.05,63
+SYN00965,2025-08-30 06:35:42,1917,62,Just finished reading this incredible book 📚 #reading #knowledge,293,2,0,0,2,1200,750,194.1,68.14,100.4,169.46,820
+SYN00966,2025-08-30 12:52:23,124,8,Monday motivation 💪 Keep pushing! #gym #fitness #goals,219,0,2,0,1,640,640,149.62,146.82,122.64,88.56,19
+SYN00967,2025-08-30 18:26:14,82,6,New product launch 🎉🚀 Check link in bio! #marketing #launch,106,5,1,0,2,750,1080,94.54,105.24,150.24,203.89,40
+SYN00968,2025-08-31 00:36:41,913,22,Throwback to an amazing trip ✈️ #travel #wanderlust,217,4,2,1,2,1080,640,164.05,154.99,162.05,112.42,451
+SYN00969,2025-08-31 06:04:09,1619,99,Weekend vibes 🌊☀️ #beach #relax #summer,146,7,1,0,2,640,1080,164.12,95.2,118.65,55.91,769
+SYN00970,2025-08-31 12:11:13,235,19,Happy birthday to my best friend 🎂❤️ #friends #celebration,193,1,3,1,2,1080,1350,166.56,93.04,94.51,95.14,70
+SYN00971,2025-08-31 18:07:17,239,13,Throwback to an amazing trip ✈️ #travel #wanderlust,85,3,2,0,1,1200,750,105.76,82.18,166.25,59.92,47
+SYN00972,2025-09-01 00:36:05,566,6,Delicious homemade pasta 🍝 Recipe in stories #foodie #cooking,296,5,0,0,1,1200,1350,151.48,95.43,118.32,102.47,188
+SYN00973,2025-09-01 06:12:50,173,2,Throwback to an amazing trip ✈️ #travel #wanderlust,151,5,2,0,3,640,1080,167.07,87.94,109.85,131.08,46
+SYN00974,2025-09-01 12:56:17,158,7,Behind the scenes of our latest shoot 📸 #bts #creative,246,7,2,1,2,1200,640,177.13,137.39,124.21,122.07,29
+SYN00975,2025-09-01 18:04:27,1159,108,Monday motivation 💪 Keep pushing! #gym #fitness #goals,34,2,0,0,2,640,750,84.29,161.88,155.42,59.14,312
+SYN00976,2025-09-02 00:33:04,836,26,Just finished reading this incredible book 📚 #reading #knowledge,299,4,0,1,2,640,1080,123.47,135.51,113.64,53.55,306
+SYN00977,2025-09-02 06:17:57,1946,131,Throwback to an amazing trip ✈️ #travel #wanderlust,76,4,0,0,1,1200,1080,104.68,116.9,149.51,128.87,250
+SYN00978,2025-09-02 12:03:55,90,3,Throwback to an amazing trip ✈️ #travel #wanderlust,259,4,5,0,2,1080,750,185.92,139.48,107.7,138.98,21
+SYN00979,2025-09-02 18:06:28,221,9,Just finished reading this incredible book 📚 #reading #knowledge,127,6,3,0,3,1080,640,144.73,118.54,136.32,88.0,24
+SYN00980,2025-09-03 00:50:37,565,49,Behind the scenes of our latest shoot 📸 #bts #creative,82,8,2,1,1,640,750,156.74,121.14,81.82,0.0,226
+SYN00981,2025-09-03 06:12:42,133,10,Behind the scenes of our latest shoot 📸 #bts #creative,291,6,2,0,3,750,640,144.29,107.73,152.44,57.87,47
+SYN00982,2025-09-03 12:30:48,871,16,Happy birthday to my best friend 🎂❤️ #friends #celebration,19,5,1,0,1,640,640,141.26,153.46,91.34,154.38,109
+SYN00983,2025-09-03 18:40:48,1754,85,Happy birthday to my best friend 🎂❤️ #friends #celebration,220,3,3,1,1,1080,1080,104.1,17.36,131.08,76.77,852
+SYN00984,2025-09-04 00:10:23,200,3,Behind the scenes of our latest shoot 📸 #bts #creative,161,2,1,0,3,640,640,116.6,34.69,62.97,94.37,22
+SYN00985,2025-09-04 06:46:54,423,23,New product launch 🎉🚀 Check link in bio! #marketing #launch,14,7,2,1,2,1080,640,132.15,161.09,115.87,134.9,142
+SYN00986,2025-09-04 12:56:14,2314,161,Happy birthday to my best friend 🎂❤️ #friends #celebration,204,3,0,1,3,1200,750,110.54,112.14,121.58,96.22,950
+SYN00987,2025-09-04 18:49:26,3495,72,Behind the scenes of our latest shoot 📸 #bts #creative,292,6,2,0,3,640,750,105.0,156.69,91.15,172.88,1451
+SYN00988,2025-09-05 00:54:38,987,36,Behind the scenes of our latest shoot 📸 #bts #creative,122,2,4,1,1,640,640,123.83,95.68,111.16,93.2,112
+SYN00989,2025-09-05 06:20:52,822,38,Throwback to an amazing trip ✈️ #travel #wanderlust,280,7,3,0,2,1200,1080,111.85,186.97,124.17,71.27,380
+SYN00990,2025-09-05 12:48:20,145,13,Happy birthday to my best friend 🎂❤️ #friends #celebration,172,4,1,0,1,1200,750,131.49,114.54,134.71,163.2,68
+SYN00991,2025-09-05 18:09:37,621,62,Monday motivation 💪 Keep pushing! #gym #fitness #goals,114,9,1,0,1,750,1350,116.71,137.98,118.51,112.15,202
+SYN00992,2025-09-06 00:35:22,787,11,Just finished reading this incredible book 📚 #reading #knowledge,190,9,1,0,1,1200,1080,109.45,102.11,161.64,61.47,230
+SYN00993,2025-09-06 06:07:14,313,25,Just finished reading this incredible book 📚 #reading #knowledge,53,3,1,0,2,750,750,102.17,84.11,155.54,131.23,37
+SYN00994,2025-09-06 12:35:50,198,9,Exciting news coming soon... Stay tuned! #teaser #announcement,291,10,1,0,1,1200,750,130.18,50.36,113.93,96.76,64
+SYN00995,2025-09-06 18:58:13,87,4,Throwback to an amazing trip ✈️ #travel #wanderlust,184,8,2,0,2,1080,1350,156.65,151.43,68.44,58.44,23
+SYN00996,2025-09-07 00:12:43,50,4,Exciting news coming soon... Stay tuned! #teaser #announcement,171,3,1,0,2,640,640,149.53,135.82,97.95,114.28,20
+SYN00997,2025-09-07 06:46:25,39,4,Exciting news coming soon... Stay tuned! #teaser #announcement,149,6,2,0,1,1200,750,84.19,123.75,36.98,102.89,10
+SYN00998,2025-09-07 12:47:33,809,77,Throwback to an amazing trip ✈️ #travel #wanderlust,141,5,2,0,2,1080,1350,155.79,74.46,108.59,34.07,302
+SYN00999,2025-09-07 18:22:09,482,30,Monday motivation 💪 Keep pushing! #gym #fitness #goals,96,4,2,1,1,1200,1350,149.31,176.62,164.06,62.33,68
